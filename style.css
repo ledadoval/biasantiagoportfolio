@@ -748,7 +748,8 @@ h1 span {
     justify-content: center;
     gap: 12px;
 
-    min-width: 180px;
+    min-width: 20px;
+    /*180px com o escrito*/
     padding: 16px 25px;
 
     border: 1px solid #555;
@@ -756,16 +757,12 @@ h1 span {
     color: var(--paper);
 
     font-family: var(--body);
-    font-size: 14px;
+    font-size: 21px;
     font-weight: 600;
     letter-spacing: 1px;
 
     text-decoration: none;
     transition: all 0.3s ease;
-}
-
-.contact-btn i {
-    font-size: 21px;
 }
 
 /* Instagram em destaque */
@@ -804,6 +801,550 @@ h1 span {
     .contact-btn {
         width: 100%;
         max-width: 320px;
+    }
+
+}
+
+
+/* =================================
+   INFINITE RACING MARQUEE
+================================= */
+
+.race-strip {
+    overflow: hidden;
+    white-space: nowrap;
+    user-select: none;
+    margin-top: 0;
+    border-top: 0;
+}
+
+.race-track {
+    display: flex;
+    width: max-content;
+    animation: raceMarquee 35s linear infinite;
+    will-change: transform;
+}
+
+.race-content {
+    flex-shrink: 0;
+    min-width: 100vw;
+    padding-right: 30px;
+    word-spacing: 8px;
+    font-size: 25px;
+}
+
+/* Movimento contínuo */
+
+@keyframes raceMarquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pausa ao passar o mouse */
+
+.race-strip:hover .race-track {
+    animation-play-state: paused;
+}
+
+/* Acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+    .race-track {
+        animation: none;
+    }
+}
+
+
+/* =====================================
+   PADDOCK DIARIES
+   MY MOTORSPORT JOURNEY
+===================================== */
+
+.journey-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 50px;
+}
+
+.journey-card {
+    position: relative;
+    min-width: 0;
+}
+
+.journey-year {
+    display: block;
+    font-family: var(--display);
+    font-size: clamp(42px, 5vw, 76px);
+    font-weight: 800;
+    font-style: italic;
+    line-height: 1;
+    color: var(--red);
+    border-bottom: 2px solid var(--red);
+    padding-bottom: 15px;
+    margin-bottom: 22px;
+}
+
+.journey-photo {
+    min-height: 0;
+    aspect-ratio: 3 / 4;
+    margin-bottom: 22px;
+    background-position: center;
+    transition: transform 0.4s ease,
+                filter 0.4s ease;
+}
+
+.journey-card:hover .journey-photo {
+    transform: translateY(-5px);
+    filter: brightness(1.08);
+}
+
+.journey-card h3 {
+    font-size: clamp(25px, 2.5vw, 36px);
+    margin-bottom: 10px;
+}
+
+.journey-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #c8c5bf;
+}
+
+.journey-quote {
+    font-family: var(--display);
+    font-size: clamp(26px, 4vw, 44px);
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+    color: var(--paper);
+    margin: 55px 0 0;
+}
+
+
+/* =====================================
+   DIFFERENT GRIDS
+===================================== */
+
+.different-grids {
+    margin-top: 70px;
+    padding-top: 75px;
+    border-top: 1px solid var(--line);
+}
+
+.different-grids .eyebrow {
+    color: #ed3c52;
+}
+
+.motorsport-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.motorsport-grid .experience {
+    min-width: 0;
+    transition: transform 0.35s ease;
+}
+
+.motorsport-grid .experience:hover {
+    transform: translateY(-6px);
+}
+
+.motorsport-grid .photo {
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+    background-position: center;
+    margin-bottom: 22px;
+}
+
+.motorsport-grid .experience h3 {
+    font-size: clamp(30px, 3.5vw, 50px);
+}
+
+.motorsport-grid .experience p:last-child {
+    font-size: 15px;
+    color: #c8c5bf;
+}
+
+
+/* =====================================
+   INSTAGRAM / RACE DIARIES
+===================================== */
+
+.diaries-social {
+    text-align: center;
+    padding: 50px 25px;
+    margin-top: 65px;
+    border: 1px solid var(--line);
+    background: #ffffff03;
+}
+
+.diaries-social .eyebrow {
+    color: #ed3c52;
+}
+
+.diaries-social h3 {
+    font-size: clamp(32px, 4vw, 55px);
+}
+
+.diaries-social p:not(.eyebrow) {
+    color: #c8c5bf;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.diaries-social .button {
+    gap: 14px;
+    margin-top: 25px;
+    background: transparent;
+    border: 1px solid var(--red);
+}
+
+.diaries-social .button:hover {
+    background: var(--red);
+}
+
+.diaries-social .button i {
+    font-size: 19px;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .journey-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 22px;
+    }
+
+    .motorsport-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 620px) {
+
+    .journey-grid {
+        gap: 28px 15px;
+        margin-top: 35px;
+    }
+
+    .journey-year {
+        font-size: 48px;
+        margin-bottom: 15px;
+    }
+
+    .journey-card h3 {
+        font-size: 26px;
+    }
+
+    .journey-card p {
+        font-size: 12px;
+    }
+
+    .journey-photo {
+        margin-bottom: 15px;
+    }
+
+    .journey-photo .photo-label {
+        display: none;
+    }
+
+    .journey-quote {
+        margin-top: 40px;
+    }
+
+    .different-grids {
+        margin-top: 45px;
+        padding-top: 45px;
+    }
+
+    .motorsport-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .diaries-social {
+        margin-top: 45px;
+        padding: 35px 15px;
+    }
+
+    .diaries-social .button {
+        justify-content: center;
+        flex-wrap: wrap;
+        font-size: 11px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .journey-photo,
+    .motorsport-grid .experience {
+        transition: none;
+    }
+
+    .journey-card:hover .journey-photo,
+    .motorsport-grid .experience:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =====================================
+   LET'S COLLABORATE + WHY ME
+===================================== */
+
+.collabs-unified {
+    background: var(--ink);
+    color: var(--paper);
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.collabs-unified .eyebrow {
+    color: #ed3c52;
+}
+
+.collabs-unified h2 {
+    font-size: clamp(45px, 6vw, 90px);
+    margin-bottom: 25px;
+}
+
+.collabs-unified h2 em {
+    color: #ed3c52;
+}
+
+.collabs-description {
+    max-width: 850px;
+    color: #c8c5bf;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* CARDS DE COLABORAÇÃO */
+
+.collabs-unified .collab-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.collabs-unified .collab-grid article {
+    padding: 25px 20px;
+    background: transparent;
+    border: 1px solid #ffffff25;
+    transition: all 0.3s ease;
+}
+
+.collabs-unified .collab-grid article i {
+    display: block;
+    font-size: 27px;
+    color: #ed3c52;
+    margin-bottom: 20px;
+}
+
+.collabs-unified .collab-grid article h3 {
+    font-size: clamp(24px, 2.4vw, 34px);
+    margin-bottom: 12px;
+}
+
+.collabs-unified .collab-grid article p {
+    color: #c8c5bf;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* EFEITO HOVER */
+
+.collabs-unified .collab-grid article:hover {
+    transform: translateY(-5px);
+    border-color: var(--red);
+    background: #ffffff06;
+}
+
+
+/* ENCERRAMENTO DA SEÇÃO */
+
+.collabs-footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.collabs-footer p {
+    margin-top: 18px;
+    color: #a9a6a0;
+    font-size: 13px;
+    font-style: italic;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+
+    .collabs-unified .collab-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 620px) {
+
+    .collabs-unified {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .collabs-unified .collab-grid {
+        gap: 12px;
+    }
+
+    .collabs-unified .collab-grid article {
+        padding: 20px 15px;
+    }
+
+    .collabs-unified .collab-grid article h3 {
+        font-size: 24px;
+    }
+
+    .collabs-unified .collab-grid article p {
+        font-size: 12px;
+    }
+
+    .collabs-description {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =====================================
+   FLOATING WHATSAPP
+===================================== */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #C5122C;
+    color: #fff;
+    border: 1px solid #ffffff30;
+    border-radius: 50%;
+
+    font-size: 32px;
+    text-decoration: none;
+
+    z-index: 9999;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+
+    animation: whatsappPulse 3s infinite;
+}
+
+
+/* EFEITO HOVER */
+
+.whatsapp-float:hover {
+    background: #a50f24;
+    color: #fff;
+    transform: translateY(-5px);
+    animation-play-state: paused;
+}
+
+
+/* TEXTO AO PASSAR O MOUSE */
+
+.whatsapp-tooltip {
+    position: absolute;
+    right: 75px;
+
+    background: #171717;
+    color: #f3efe6;
+
+    padding: 12px 18px;
+    border: 1px solid #ffffff25;
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(8px);
+
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.whatsapp-float:hover .whatsapp-tooltip,
+.whatsapp-float:focus-visible .whatsapp-tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+
+/* ANIMAÇÃO SUAVE */
+
+@keyframes whatsappPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(197, 18, 44, 0.4);
+    }
+
+    60% {
+        box-shadow: 0 0 0 12px rgba(197, 18, 44, 0);
+    }
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 620px) {
+
+    .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 28px;
+    }
+
+    .whatsapp-tooltip {
+        display: none;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .whatsapp-float {
+        animation: none;
+        transition: none;
     }
 
 }
