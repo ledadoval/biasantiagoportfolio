@@ -60,3 +60,53 @@ if ('IntersectionObserver' in window) {
   }, {rootMargin: '-15% 0px -55% 0px'});
   document.querySelectorAll('main > section:not([hidden])').forEach(section => active.observe(section));
 }
+
+
+// =====================================
+// ALL ACCESS PASS - INTERAÇÃO 3D
+// =====================================
+
+(() => {
+
+    const passStage = document.getElementById('passStage');
+    const accessPass = document.getElementById('accessPass');
+
+    if (!passStage || !accessPass) return;
+
+    const reducedMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+    );
+
+    passStage.addEventListener('pointermove', (event) => {
+
+        if (reducedMotion.matches) return;
+        if (event.pointerType === 'touch') return;
+
+        const rect = passStage.getBoundingClientRect();
+
+        const x =
+            (event.clientX - rect.left) / rect.width - 0.5;
+
+        const y =
+            (event.clientY - rect.top) / rect.height - 0.5;
+
+        const rotateY = x * 35;
+        const rotateX = y * -35;
+
+        accessPass.style.transform = `
+            rotateY(${rotateY}deg)
+            rotateX(${rotateX}deg)
+            rotate(8deg)
+        `;
+
+    });
+
+    function resetPass() {
+        accessPass.style.transform = 'rotate(8deg)';
+    }
+
+    passStage.addEventListener('pointerleave', resetPass);
+    passStage.addEventListener('pointercancel', resetPass);
+
+})();
+

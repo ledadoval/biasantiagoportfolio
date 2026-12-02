@@ -1,13 +1,26 @@
 /* BEYOND THE GRID — identidade visual */
+
 :root {
-    --ink: #161616;
-    --paper: #f3efe6;
-    --red: #c5122c;
-    --muted: #a9a6a0;
-    --line: #ffffff24;
-    --display: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
-    --body: 'Space Grotesk', Arial, sans-serif
+    /* PALETA DE CORES */
+
+    --ink: #211D20;
+    --paper: #F0EAE2;
+    --red: #8F1838;
+    --silver: #A5A09B;
+    --rose: #D5B7B5;
+    --red-hover: #70132C;
+
+    --muted: var(--silver);
+    --line: #D5B7B540;
+
+    /* TIPOGRAFIA */
+
+    --display: 'Times New Roman', Times, serif;
+    --body: 'Source Sans 3', Arial, sans-serif;
+    --script: 'Pinyon Script', cursive;
+    --racing: 'Barlow Condensed', sans-serif;
 }
+
 
 * {
     box-sizing: border-box
@@ -53,7 +66,7 @@ p+p {
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid #ef5265;
+    outline: 3px solid var(--rose);
     outline-offset: 5px
 }
 
@@ -79,7 +92,7 @@ button:focus-visible {
     align-items: center;
     justify-content: space-between;
     padding: 14px 6%;
-    background: #161616f5;
+    background: #211D20F5;
     border-bottom: 1px solid var(--line);
     backdrop-filter: blur(12px)
 }
@@ -92,7 +105,7 @@ button:focus-visible {
 
 .logo span,
 h1 span {
-    color: var(--red)
+    color: var(--rose)
 }
 
 .logo small {
@@ -111,7 +124,7 @@ h1 span {
 
 .navigation a:hover,
 .navigation a.active {
-    color: #ff6478
+    color: var(--rose)
 }
 
 .nav-cta {
@@ -162,10 +175,10 @@ h1 span {
     display: inline-block;
     width: 8px;
     height: 8px;
-    background: #ff4059;
+    background: var(--rose);
     border-radius: 50%;
     margin-right: 7px;
-    box-shadow: 0 0 12px #ff4059
+    box-shadow: 0 0 12px var(--rose)
 }
 
 .hero-kicker {
@@ -189,13 +202,13 @@ h1 span {
 
 .hero h2 em,
 .section h2 em {
-    color: #ed3c52;
+    color: var(--rose);
     font-style: italic
 }
 
 .hero-copy>p:not(.eyebrow):not(.hero-kicker) {
     max-width: 470px;
-    color: #c8c5bf
+    color: var(--paper)
 }
 
 .button {
@@ -204,7 +217,7 @@ h1 span {
     justify-content: space-between;
     gap: 24px;
     background: var(--red);
-    color: white;
+    color: var(--paper);
     padding: 15px 23px;
     font-size: 13px;
     font-weight: 700;
@@ -215,7 +228,7 @@ h1 span {
 }
 
 .button:hover {
-    background: #a50f24;
+    background: var(--red-hover);
     transform: translateY(-3px)
 }
 
@@ -237,18 +250,18 @@ h1 span {
     overflow: hidden;
     isolation: isolate;
     min-height: 260px;
-    background-color: #29292b;
-    background-image: var(--photo), repeating-linear-gradient(135deg, #303033 0 1px, transparent 1px 22px);
+    background-color: #30292D;
+    background-image: var(--photo), repeating-linear-gradient(135deg, #40353A 0 1px, transparent 1px 22px);
     background-size: cover, auto;
     background-position: center;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid #ffffff18
+    border: 1px solid #D5B7B520
 }
 
 .photo:after {
-    content: '';
+    content: "";
     position: absolute;
     inset: 50% 0 0;
     background: linear-gradient(transparent, #0008);
@@ -259,9 +272,9 @@ h1 span {
 .photo-placeholder {
     font-size: 11px;
     letter-spacing: 2px;
-    color: #b6b6b6;
+    color: var(--silver);
     padding: 12px;
-    border: 1px dashed #ffffff45;
+    border: 1px dashed #D5B7B550;
     text-align: center
 }
 
@@ -273,7 +286,7 @@ h1 span {
     position: absolute;
     bottom: 18px;
     left: 20px;
-    color: white;
+    color: var(--paper);
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -290,12 +303,14 @@ h1 span {
     overflow: hidden;
     white-space: nowrap;
     background: var(--red);
-    color: white;
+    color: var(--paper);
     font: italic 700 22px/1.2 var(--display);
     letter-spacing: 3px;
     padding: 13px 0;
     text-align: center;
-    border-top: 4px solid var(--paper);
+    border-top: 0;
+    user-select: none;
+    margin-top: 0;
     border-bottom: 4px solid var(--paper)
 }
 
@@ -348,14 +363,14 @@ h1 span {
 
 .sticker {
     display: inline-block;
-    background: #f1d86b;
-    color: #242019;
+    background: var(--rose);
+    color: var(--ink);
     padding: 13px 17px;
     margin: 26px 0 14px;
     font-size: 13px;
     font-weight: 700;
     transform: rotate(-2deg);
-    box-shadow: 3px 4px 0 #161616
+    box-shadow: 3px 4px 0 var(--ink)
 }
 
 .tags {
@@ -376,43 +391,8 @@ h1 span {
 }
 
 .paddock .intro,
-.why>p:not(.eyebrow),
 .contact>p:not(.eyebrow) {
-    color: #c8c5bf
-}
-
-.featured {
-    display: grid;
-    grid-template-columns: 1.15fr .85fr;
-    border: 1px solid var(--line);
-    margin-bottom: 28px
-}
-
-.featured-photo {
-    min-height: 450px
-}
-
-.featured-copy {
-    padding: clamp(25px, 4vw, 58px);
-    align-self: center
-}
-
-.featured-copy .accent {
-    color: #ff6478;
-    font-weight: 700;
-    margin: 0 0 15px
-}
-
-.featured-copy .tag {
-    display: inline-block;
-    margin-top: 25px
-}
-
-.experience-grid,
-.collab-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px
+    color: var(--paper)
 }
 
 .experience .photo {
@@ -427,63 +407,17 @@ h1 span {
 }
 
 .experience>p:last-child {
-    color: #c8c5bf;
+    color: var(--paper);
     max-width: 480px
 }
 
-.why {
-    border-bottom: 1px solid var(--line)
-}
-
-.why>p:not(.eyebrow) {
-    max-width: 780px
-}
-
-.pillars {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    margin-top: 44px
-}
-
-.pillars article {
-    border-top: 2px solid var(--red);
-    padding: 24px 0
-}
-
-.pillars article>span,
 .collab-grid article>span {
     display: block;
-    color: #ed3c52;
+    color: var(--rose);
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
     margin-bottom: 16px
-}
-
-.collabs {
-    background: var(--paper);
-    color: var(--ink)
-}
-
-.collab-grid article {
-    padding: 32px;
-    border: 1px solid #16161630;
-    transition: background .2s, color .2s, transform .2s
-}
-
-.collab-grid article:hover {
-    background: var(--ink);
-    color: var(--paper);
-    transform: translateY(-4px)
-}
-
-.collab-grid article>span {
-    color: var(--red)
-}
-
-.collab-grid article:hover>span {
-    color: #ff6478
 }
 
 .stats {
@@ -500,7 +434,7 @@ h1 span {
 
 .stats strong {
     font: 800 55px/1 var(--display);
-    color: #ff6478
+    color: var(--rose)
 }
 
 .contact {
@@ -516,7 +450,7 @@ h1 span {
 }
 
 .contact .eyebrow {
-    color: #ff6478
+    color: var(--rose)
 }
 
 .contact .sign-off {
@@ -537,14 +471,14 @@ h1 span {
 }
 
 .footer:before {
-    content: '';
+    content: "";
     width: 42px;
     height: 28px;
     background: conic-gradient(var(--paper) 25%, var(--ink) 0 50%, var(--paper) 0 75%, var(--ink) 0) 0 0/14px 14px
 }
 
 .footer a:hover {
-    color: white
+    color: var(--paper)
 }
 
 /* Animações progressivas: sem JS, todo o conteúdo continua visível. */
@@ -615,10 +549,6 @@ h1 span {
         min-height: 400px
     }
 
-    .featured-photo {
-        min-height: 390px
-    }
-
     .stats {
         grid-template-columns: repeat(2, 1fr)
     }
@@ -627,9 +557,8 @@ h1 span {
 @media(max-width:620px) {
 
     .hero,
-    .about,
-    .lifestyle,
-    .featured {
+.about,
+.lifestyle {
         grid-template-columns: 1fr
     }
 
@@ -638,7 +567,7 @@ h1 span {
     }
 
     .hero h1 {
-        font-size: clamp(74px, 16vw, 115px)
+        font-size: clamp(54px, 15vw, 115px)
     }
 
     .hero-photo {
@@ -660,29 +589,6 @@ h1 span {
         aspect-ratio: 4/5
     }
 
-    .featured-photo {
-        min-height: 0;
-        aspect-ratio: 4/3
-    }
-
-    .experience-grid,
-    .collab-grid,
-    .pillars {
-        grid-template-columns: 1fr
-    }
-
-    .experience-grid {
-        gap: 38px
-    }
-
-    .collab-grid article {
-        padding: 25px
-    }
-
-    .pillars {
-        gap: 8px
-    }
-
     .section h2 {
         font-size: clamp(52px, 12vw, 75px)
     }
@@ -700,7 +606,7 @@ h1 span {
         width: 100%
     }
 
-    .race-strip {
+    .race-content {
         font-size: 17px
     }
 
@@ -728,7 +634,6 @@ h1 span {
     }
 }
 
-
 /* =================================
    LET'S TALK - BOTÕES DE CONTATO
 ================================= */
@@ -752,7 +657,7 @@ h1 span {
     /*180px com o escrito*/
     padding: 16px 25px;
 
-    border: 1px solid #555;
+    border: 1px solid var(--silver);
     background: transparent;
     color: var(--paper);
 
@@ -770,7 +675,7 @@ h1 span {
 .contact-btn.instagram {
     background: var(--red);
     border-color: var(--red);
-    color: #fff;
+    color: var(--paper);
 }
 
 /* Efeito ao passar o mouse */
@@ -784,9 +689,9 @@ h1 span {
 }
 
 .contact-btn.instagram:hover {
-    background: #a50f24;
-    border-color: #a50f24;
-    color: #fff;
+    background: var(--red-hover);
+    border-color: var(--red-hover);
+    color: var(--paper);
 }
 
 /* Responsividade para celular */
@@ -805,18 +710,9 @@ h1 span {
 
 }
 
-
 /* =================================
    INFINITE RACING MARQUEE
 ================================= */
-
-.race-strip {
-    overflow: hidden;
-    white-space: nowrap;
-    user-select: none;
-    margin-top: 0;
-    border-top: 0;
-}
 
 .race-track {
     display: flex;
@@ -859,7 +755,6 @@ h1 span {
     }
 }
 
-
 /* =====================================
    PADDOCK DIARIES
    MY MOTORSPORT JOURNEY
@@ -884,7 +779,7 @@ h1 span {
     font-weight: 800;
     font-style: italic;
     line-height: 1;
-    color: var(--red);
+    color: var(--rose);
     border-bottom: 2px solid var(--red);
     padding-bottom: 15px;
     margin-bottom: 22px;
@@ -912,7 +807,7 @@ h1 span {
 .journey-card p {
     font-size: 14px;
     line-height: 1.7;
-    color: #c8c5bf;
+    color: var(--paper);
 }
 
 .journey-quote {
@@ -925,7 +820,6 @@ h1 span {
     margin: 55px 0 0;
 }
 
-
 /* =====================================
    DIFFERENT GRIDS
 ===================================== */
@@ -937,7 +831,7 @@ h1 span {
 }
 
 .different-grids .eyebrow {
-    color: #ed3c52;
+    color: var(--rose);
 }
 
 .motorsport-grid {
@@ -969,9 +863,8 @@ h1 span {
 
 .motorsport-grid .experience p:last-child {
     font-size: 15px;
-    color: #c8c5bf;
+    color: var(--paper);
 }
-
 
 /* =====================================
    INSTAGRAM / RACE DIARIES
@@ -982,11 +875,11 @@ h1 span {
     padding: 50px 25px;
     margin-top: 65px;
     border: 1px solid var(--line);
-    background: #ffffff03;
+    background: #D5B7B503;
 }
 
 .diaries-social .eyebrow {
-    color: #ed3c52;
+    color: var(--rose);
 }
 
 .diaries-social h3 {
@@ -994,7 +887,7 @@ h1 span {
 }
 
 .diaries-social p:not(.eyebrow) {
-    color: #c8c5bf;
+    color: var(--paper);
     max-width: 500px;
     margin: 0 auto;
 }
@@ -1013,7 +906,6 @@ h1 span {
 .diaries-social .button i {
     font-size: 19px;
 }
-
 
 /* =====================================
    RESPONSIVIDADE
@@ -1101,7 +993,6 @@ h1 span {
 
 }
 
-
 /* =====================================
    LET'S COLLABORATE + WHY ME
 ===================================== */
@@ -1114,7 +1005,7 @@ h1 span {
 }
 
 .collabs-unified .eyebrow {
-    color: #ed3c52;
+    color: var(--rose);
 }
 
 .collabs-unified h2 {
@@ -1123,16 +1014,15 @@ h1 span {
 }
 
 .collabs-unified h2 em {
-    color: #ed3c52;
+    color: var(--rose);
 }
 
 .collabs-description {
     max-width: 850px;
-    color: #c8c5bf;
+    color: var(--paper);
     font-size: 16px;
     line-height: 1.7;
 }
-
 
 /* CARDS DE COLABORAÇÃO */
 
@@ -1146,14 +1036,14 @@ h1 span {
 .collabs-unified .collab-grid article {
     padding: 25px 20px;
     background: transparent;
-    border: 1px solid #ffffff25;
+    border: 1px solid var(--line);
     transition: all 0.3s ease;
 }
 
 .collabs-unified .collab-grid article i {
     display: block;
     font-size: 27px;
-    color: #ed3c52;
+    color: var(--rose);
     margin-bottom: 20px;
 }
 
@@ -1163,20 +1053,18 @@ h1 span {
 }
 
 .collabs-unified .collab-grid article p {
-    color: #c8c5bf;
+    color: var(--paper);
     font-size: 13px;
     line-height: 1.6;
 }
-
 
 /* EFEITO HOVER */
 
 .collabs-unified .collab-grid article:hover {
     transform: translateY(-5px);
     border-color: var(--red);
-    background: #ffffff06;
+    background: #D5B7B506;
 }
-
 
 /* ENCERRAMENTO DA SEÇÃO */
 
@@ -1187,11 +1075,10 @@ h1 span {
 
 .collabs-footer p {
     margin-top: 18px;
-    color: #a9a6a0;
+    color: var(--silver);
     font-size: 13px;
     font-style: italic;
 }
-
 
 /* RESPONSIVIDADE */
 
@@ -1232,7 +1119,6 @@ h1 span {
 
 }
 
-
 /* =====================================
    FLOATING WHATSAPP
 ===================================== */
@@ -1249,9 +1135,9 @@ h1 span {
     align-items: center;
     justify-content: center;
 
-    background: #C5122C;
-    color: #fff;
-    border: 1px solid #ffffff30;
+    background: var(--red);
+    color: var(--paper);
+    border: 1px solid var(--line);
     border-radius: 50%;
 
     font-size: 32px;
@@ -1265,16 +1151,14 @@ h1 span {
     animation: whatsappPulse 3s infinite;
 }
 
-
 /* EFEITO HOVER */
 
 .whatsapp-float:hover {
-    background: #a50f24;
-    color: #fff;
+    background: var(--red-hover);
+    color: var(--paper);
     transform: translateY(-5px);
     animation-play-state: paused;
 }
-
 
 /* TEXTO AO PASSAR O MOUSE */
 
@@ -1282,11 +1166,11 @@ h1 span {
     position: absolute;
     right: 75px;
 
-    background: #171717;
-    color: #f3efe6;
+    background: var(--ink);
+    color: var(--paper);
 
     padding: 12px 18px;
-    border: 1px solid #ffffff25;
+    border: 1px solid var(--line);
     border-radius: 5px;
 
     font-size: 13px;
@@ -1308,19 +1192,17 @@ h1 span {
     transform: translateX(0);
 }
 
-
 /* ANIMAÇÃO SUAVE */
 
 @keyframes whatsappPulse {
     0%, 100% {
-        box-shadow: 0 0 0 0 rgba(197, 18, 44, 0.4);
+        box-shadow: 0 0 0 0 rgba(143, 24, 56, 0.4);
     }
 
     60% {
-        box-shadow: 0 0 0 12px rgba(197, 18, 44, 0);
+        box-shadow: 0 0 0 12px rgba(143, 24, 56, 0);
     }
 }
-
 
 /* RESPONSIVIDADE */
 
@@ -1348,3 +1230,569 @@ h1 span {
     }
 
 }
+
+/* =====================================
+   BEYOND THE TRACK - INTERESTS
+===================================== */
+
+.sports-interests {
+    margin-top: 30px;
+}
+
+.sports-interests .eyebrow {
+    margin-bottom: 15px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.sports-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.sports-tags span {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 18px;
+
+    border: 1px solid currentColor;
+    background: transparent;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: default;
+    transition: all 0.3s ease;
+}
+
+.sports-tags i {
+    font-size: 17px;
+    color: var(--red);
+    transition: color 0.3s ease;
+}
+
+/* EFEITO HOVER */
+
+.sports-tags span:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: var(--paper);
+    transform: translateY(-3px);
+}
+
+.sports-tags span:hover i {
+    color: var(--paper);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 620px) {
+
+    .sports-tags {
+        gap: 8px;
+    }
+
+    .sports-tags span {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* =====================================
+   TYPOGRAPHY — LUXURY EDITORIAL
+===================================== */
+
+/* LOGOTIPO */
+
+.logo {
+    font-family: var(--display);
+    font-size: 42px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: -3px;
+}
+
+.logo small {
+    font-family: var(--body);
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+/* NOME PRINCIPAL */
+
+.hero h1 {
+    font-family: var(--display);
+    font-size: clamp(58px, 7.8vw, 135px);
+    font-weight: 400;
+    font-style: normal;
+    line-height: 0.88;
+    letter-spacing: -0.055em;
+}
+
+.hero h1 em {
+    font-weight: 400;
+    font-style: italic;
+    color: var(--rose);
+}
+
+
+/* SUBTÍTULO DA CAPA */
+
+.hero h2 {
+    font-family: var(--display);
+    font-size: clamp(28px, 3.5vw, 52px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -1px;
+}
+
+
+/* TÍTULOS DAS SEÇÕES */
+
+.section h2 {
+    font-family: var(--display);
+    font-size: clamp(42px, 5.5vw, 86px);
+    font-weight: 400;
+    line-height: 0.98;
+    letter-spacing: -0.045em;
+}
+
+.section h2 em {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.section h3 {
+    font-family: var(--display);
+    font-size: clamp(25px, 2.6vw, 42px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+}
+
+
+/* TEXTOS */
+
+body {
+    font-family: var(--body);
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.eyebrow,
+.hero-kicker,
+.navigation,
+.button,
+.tags,
+.sports-tags,
+.photo-label {
+    font-family: var(--body);
+}
+
+.eyebrow {
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+
+/* LINHA DO TEMPO */
+
+.journey-year {
+    font-family: var(--display);
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: -3px;
+}
+
+.journey-quote {
+    font-family: var(--display);
+    font-weight: 400;
+    font-style: italic;
+}
+
+
+/* FRASES EDITORIAIS */
+
+.sticker,
+.contact .sign-off,
+.collabs-footer p {
+    font-family: var(--display);
+    font-size: clamp(20px, 2vw, 28px);
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: 0;
+    line-height: 1.4;
+}
+
+.sticker {
+    background: transparent;
+    color: var(--red);
+    box-shadow: none;
+    padding: 0;
+    transform: none;
+    margin: 24px 0 14px;
+}
+
+
+/* FAIXA ANIMADA
+   Preservando a identidade esportiva */
+
+.race-strip,
+.race-content {
+    font-family: var(--racing);
+    font-weight: 700;
+    font-style: italic;
+    letter-spacing: 3px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .hero h1 {
+        font-size: clamp(48px, 8vw, 85px);
+    }
+
+}
+
+@media (max-width: 620px) {
+
+    .hero h1 {
+        font-size: clamp(48px, 12vw, 80px);
+        letter-spacing: -0.05em;
+    }
+
+    .section h2 {
+        font-size: clamp(38px, 10vw, 62px);
+    }
+
+    .section h3 {
+        font-size: 28px;
+    }
+
+    .journey-year {
+        font-size: 46px;
+    }
+
+    .collabs-unified .collab-grid article h3 {
+        font-size: 23px;
+    }
+
+    .race-content {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =====================================
+   ALL ACCESS PASS
+   BEYOND THE GRID
+===================================== */
+
+.pass-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 570px;
+    padding: 65px 30px;
+
+    perspective: 1000px;
+    overflow: hidden;
+
+    background: radial-gradient(
+        ellipse at center,
+        #50313b,
+        var(--ink) 75%
+    );
+}
+
+
+/* TEXTURA DO FUNDO */
+
+.pass-stage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: repeating-linear-gradient(
+        130deg,
+        transparent 0 38px,
+        #D5B7B50b 39px 40px
+    );
+
+    pointer-events: none;
+}
+
+
+/* CREDENCIAL */
+
+.access-pass {
+    position: relative;
+
+    width: clamp(220px, 23vw, 310px);
+    padding: 20px;
+
+    background: var(--paper);
+    color: var(--ink);
+
+    box-shadow: 12px 20px 45px #0007;
+
+    transform: rotate(8deg);
+    transform-style: preserve-3d;
+
+    transition: transform 0.18s ease-out;
+
+    animation: passFloat 5s ease-in-out infinite;
+
+    will-change: transform;
+}
+
+
+/* FLUTUAÇÃO */
+
+@keyframes passFloat {
+
+    0%, 100% {
+        translate: 0 -8px;
+        rotate: -2deg;
+    }
+
+    50% {
+        translate: 0 8px;
+        rotate: 2deg;
+    }
+
+}
+
+
+/* ABERTURA SUPERIOR DA CREDENCIAL */
+
+.pass-slot {
+    width: 48px;
+    height: 9px;
+    border-radius: 10px;
+
+    background: var(--ink);
+    margin: 0 auto 20px;
+}
+
+
+/* IDENTIDADE */
+
+.pass-brand {
+    font-family: var(--body);
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+
+/* NOME */
+
+.pass-name {
+    font-family: var(--display);
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: 400;
+    font-style: italic;
+    line-height: 0.95;
+
+    letter-spacing: -1.5px;
+    padding: 25px 0;
+}
+
+
+/* QUADRO COM O CARRO */
+
+.pass-film {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    aspect-ratio: 1.8 / 1;
+    overflow: hidden;
+
+    background: var(--ink);
+    color: var(--rose);
+}
+
+.pass-film svg {
+    width: 90%;
+    height: auto;
+}
+
+
+/* REFLEXO ANIMADO */
+
+.pass-film::after {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: -40%;
+    width: 40%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #D5B7B52b,
+        transparent
+    );
+
+    animation: passScan 4s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes passScan {
+
+    from {
+        left: -40%;
+    }
+
+    to {
+        left: 140%;
+    }
+
+}
+
+
+/* FAIXA VERMELHO CEREJA */
+
+.pass-access {
+    margin-top: 13px;
+    padding: 13px 8px;
+
+    background: var(--red);
+    color: var(--paper);
+
+    font-family: var(--body);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+
+/* INFORMAÇÕES DA CREDENCIAL */
+
+.pass-meta {
+    margin: 15px 0;
+
+    font-family: var(--body);
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+
+/* CÓDIGO DE BARRAS DECORATIVO */
+
+.pass-barcode {
+    height: 35px;
+
+    background: repeating-linear-gradient(
+        90deg,
+        var(--ink) 0 2px,
+        transparent 2px 5px,
+        var(--ink) 5px 6px,
+        transparent 6px 9px,
+        var(--ink) 9px 12px,
+        transparent 12px 15px
+    );
+}
+
+
+/* INDICAÇÃO DE INTERATIVIDADE */
+
+.pass-hint {
+    position: absolute;
+
+    bottom: 25px;
+    right: 25px;
+
+    font-family: var(--body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    color: var(--rose);
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .pass-stage {
+        min-height: 480px;
+        padding: 45px 25px;
+    }
+
+    .access-pass {
+        width: 240px;
+    }
+
+}
+
+@media (max-width: 620px) {
+
+    .pass-stage {
+        min-height: 470px;
+        padding: 50px 25px;
+    }
+
+    .access-pass {
+        width: 230px;
+    }
+
+    .pass-name {
+        font-size: 40px;
+    }
+
+    .pass-hint {
+        display: none;
+    }
+
+}
+
+
+/* DISPOSITIVOS SEM MOUSE */
+
+@media (hover: none) {
+
+    .pass-hint {
+        display: none;
+    }
+
+}
+
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .access-pass,
+    .pass-film::after {
+        animation: none;
+        transition: none;
+    }
+
+}
+
+
+
+

@@ -13,6 +13,9 @@
         href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700&family=Pinyon+Script&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
@@ -33,21 +36,88 @@
         <section id="home" class="hero">
             <div class="hero-copy">
                 <p class="eyebrow"><span class="live-dot"></span> SÃO PAULO, BRASIL / MOTORSPORT & LIFESTYLE</p>
-                <p class="hero-kicker">Beyond the grid — 01</p>
-                <h1>BEATRIZ<br>SANTIAGO<span>.</span></h1>
+                <!--<h1>Beatriz<br><em>Santiago</em><span>.</span></h1>-->
                 <h2>Business mind.<br><em>Motorsport heart.</em></h2>
-                <p>Entre planilhas e bandeiras quadriculadas, encontrei meu lugar favorito: perto das pistas. Sou a Bia,
-                    e para mim automobilismo nunca foi só sobre a corrida.</p>
+                <p>Entre planilhas e bandeiras quadriculadas, encontrei meu lugar favorito: perto das pistas.</p>
                 <a class="button" href="#paddock">Explore my world <span>↘</span></a>
                 <a class="social-link" href="https://www.instagram.com/biasantiago08/" target="_blank"
                     rel="noopener noreferrer">@biasantiago08 ↗</a>
             </div>
             <!-- FOTO DE CAPA: crie a pasta images e adicione capa.jpg. -->
-            <figure class="photo hero-photo" style="--photo:url('images/beatriz-santiago-formula-1.jpg')" role="img"
-                aria-label="Espaço para fotografia de Beatriz no autódromo">
-                <span class="photo-placeholder">01 / FOTO DE CAPA</span><span class="photo-label">OFFICE MODE: OFF. RACE
-                    MODE: ON.</span>
-            </figure>
+
+            <!-- ALL ACCESS PASS -->
+
+            <div class="pass-stage" id="passStage">
+
+                <div class="access-pass" id="accessPass">
+
+                    <div class="pass-slot"></div>
+
+                    <div class="pass-brand">
+                        BEYOND THE GRID ✦
+                    </div>
+
+                    <div class="pass-name">
+                        Beatriz<br>
+                        Santiago.
+                    </div>
+
+                    <!-- ILUSTRAÇÃO DO CARRO -->
+
+                    <div class="pass-film">
+
+                        <svg viewBox="0 0 180 85" aria-hidden="true">
+
+                            <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+
+                                <path d="M8 58L25 53 43 30 86 24
+                             115 28 143 49 167 54
+                             173 65 8 65Z" />
+
+                                <path d="M47 32L36 49H119L104 31Z" />
+
+                                <path d="M80 28L80 49
+                             M86 51L86 64
+                             M12 57H26
+                             M148 53H165" />
+
+                                <circle cx="44" cy="65" r="12" fill="#211D20" />
+
+                                <circle cx="138" cy="65" r="12" fill="#211D20" />
+
+                                <circle cx="44" cy="65" r="5" />
+                                <circle cx="138" cy="65" r="5" />
+
+                                <path d="M0 80H180
+                             M5 14H56
+                             M2 21H35" opacity=".4" />
+
+                            </g>
+
+                        </svg>
+
+                    </div>
+
+                    <div class="pass-access">
+                        RACE WEEKEND
+                    </div>
+
+                    <div class="pass-meta">
+                        HOLDER: BEATRIZ SANTIAGO<br>
+                        MOTORSPORT &amp; LIFESTYLE<br>
+                        PERSONAL EDITION / 2026
+                    </div>
+
+                    <div class="pass-barcode" aria-hidden="true"></div>
+
+                </div>
+
+                <span class="pass-hint">
+                    MOVE YOUR CURSOR ↗
+                </span>
+
+            </div>
+
         </section>
 
         <div class="race-strip" aria-hidden="true">
@@ -70,7 +140,7 @@
 
         <section id="about" class="section about">
             <figure class="photo profile-photo"
-                style="--photo:url('images/beatriz-santiago-grande-premio-de-formula-1-2025.jpg')" role="img"
+                style="--photo:url('images/beatriz-santiago-formula-1.jpg')" role="img"
                 aria-label="Espaço para retrato de Beatriz"><span class="photo-placeholder">02 / RETRATO DA
                     BIA</span><span class="photo-label">MORE THAN A JOB TITLE.</span></figure>
             <div class="section-copy">
@@ -121,10 +191,12 @@
 
                     <span class="journey-year">2023</span>
 
-                    <figure class="photo journey-photo" style="--photo:url('images/f1-2023.jpg')">
-                        <span class="photo-placeholder">F1 / 2023</span>
-                        <span class="photo-label">RACE MEMORIES</span>
-                    </figure>
+                    <a href="https://www.instagram.com/stories/highlights/18014654437808013/">
+                        <figure class="photo journey-photo" style="--photo:url('images/formula-1-2023.jpg')">
+                            <span class="photo-placeholder">F1 / 2023</span>
+                            <span class="photo-label">RACE MEMORIES</span>
+                        </figure>
+                    </a>
 
                     <h3>São Paulo GP</h3>
 
@@ -138,10 +210,12 @@
 
                     <span class="journey-year">2024</span>
 
-                    <figure class="photo journey-photo" style="--photo:url('images/f1-2024.jpg')">
-                        <span class="photo-placeholder">F1 / 2024</span>
-                        <span class="photo-label">BACK ON TRACK</span>
-                    </figure>
+                    <a href="https://www.instagram.com/stories/highlights/17947695170766807/">
+                        <figure class="photo journey-photo" style="--photo:url('images/formula-1-2024.jpg')">
+                            <span class="photo-placeholder">F1 / 2024</span>
+                            <span class="photo-label">BACK ON TRACK</span>
+                        </figure>
+                    </a>
 
                     <h3>São Paulo GP</h3>
 
@@ -155,10 +229,12 @@
 
                     <span class="journey-year">2025</span>
 
-                    <figure class="photo journey-photo" style="--photo:url('images/f1-2025.jpg')">
-                        <span class="photo-placeholder">F1 / 2025</span>
-                        <span class="photo-label">RACE MODE: ON</span>
-                    </figure>
+                    <a href="https://www.instagram.com/stories/highlights/18076093348939656/">
+                        <figure class="photo journey-photo" style="--photo:url('images/formula-1-2025.jpg')">
+                            <span class="photo-placeholder">F1 / 2025</span>
+                            <span class="photo-label">RACE MODE: ON</span>
+                        </figure>
+                    </a>
 
                     <h3>São Paulo GP</h3>
 
@@ -172,10 +248,12 @@
 
                     <span class="journey-year">2026</span>
 
-                    <figure class="photo journey-photo" style="--photo:url('images/f1-2026.jpg')">
-                        <span class="photo-placeholder">F1 / 2026</span>
-                        <span class="photo-label">BEHIND THE SCENES</span>
-                    </figure>
+                    <a href="https://www.instagram.com/stories/highlights/17946956736382649/">
+                        <figure class="photo journey-photo" style="--photo:url('images/formula-1-2026-paddock.jpg')">
+                            <span class="photo-placeholder">F1 / 2026</span>
+                            <span class="photo-label">BEHIND THE SCENES</span>
+                        </figure>
+                    </a>
 
                     <h3>São Paulo GP</h3>
 
@@ -210,12 +288,12 @@
 
                     <!-- PORSCHE CUP -->
                     <article class="experience">
-
-                        <figure class="photo" style="--photo:url('images/porschecup.jpg')">
-                            <span class="photo-placeholder">PORSCHE CUP</span>
-                            <span class="photo-label">01 / PERFORMANCE</span>
-                        </figure>
-
+                        <a href="https://www.instagram.com/stories/highlights/18123515767958891/">
+                            <figure class="photo" style="--photo:url('images/porsche-cup.jpg')">
+                                <span class="photo-placeholder">PORSCHE CUP</span>
+                                <span class="photo-label">01 / PERFORMANCE</span>
+                            </figure>
+                        </a>
                         <p class="eyebrow">PRECISION & PERFORMANCE</p>
 
                         <h3>Porsche Cup</h3>
@@ -231,10 +309,12 @@
                     <!-- STOCK CAR -->
                     <article class="experience">
 
-                        <figure class="photo" style="--photo:url('images/stockcar.jpg')">
-                            <span class="photo-placeholder">STOCK CAR</span>
-                            <span class="photo-label">02 / RACING CULTURE</span>
-                        </figure>
+                        <a href="https://www.instagram.com/stories/highlights/18402573880146741/">
+                            <figure class="photo" style="--photo:url('images/stock-car.jpg')">
+                                <span class="photo-placeholder">STOCK CAR</span>
+                                <span class="photo-label">02 / RACING CULTURE</span>
+                            </figure>
+                        </a>
 
                         <p class="eyebrow">BRAZILIAN MOTORSPORT</p>
 
@@ -251,10 +331,12 @@
                     <!-- FÓRMULA E -->
                     <article class="experience">
 
-                        <figure class="photo" style="--photo:url('images/formulae.jpg')">
-                            <span class="photo-placeholder">FORMULA E</span>
-                            <span class="photo-label">03 / INNOVATION</span>
-                        </figure>
+                        <a href="https://www.instagram.com/stories/highlights/18046401845472488/">
+                            <figure class="photo" style="--photo:url('images/formula-e.jpg')">
+                                <span class="photo-placeholder">FORMULA E</span>
+                                <span class="photo-label">03 / INNOVATION</span>
+                            </figure>
+                        </a>
 
                         <p class="eyebrow">THE ELECTRIC SIDE</p>
 
@@ -304,14 +386,47 @@
             <div class="section-copy">
                 <p class="eyebrow">03 / BEYOND THE TRACK</p>
                 <h2>Life is not<br><em>on autopilot.</em></h2>
-                <p>Minha curiosidade <strong> não termina na bandeirada</strong> . Gosto de descobrir São Paulo,
-                    conhecer novas pessoas,
-                    viver eventos, explorar tecnologia e compartilhar o cotidiano sem roteiro engessado.</p>
-                <p>Um pouco de tudo, com meu próprio jeito de contar histórias. E, quase sempre, uma figurinha no final.
+                <p>Minha curiosidade <strong> não termina na bandeirada</strong>. </p>
+
+                <p>Gosto da energia das arquibancadas, da cultura esportiva e de tudo aquilo que transforma
+                    uma competição em uma experiência inesquecível.</p>
+                <p>Viver eventos, explorar tecnologia e compartilhar o cotidiano sem roteiro engessado.</p>
+
                 </p>
-                <div class="tags">
-                    <span>Lifestyle</span><span>Eventos</span><span>Tecnologia</span><span>Networking</span>
+
+                <div class="sports-interests">
+
+                    <p class="eyebrow">ALSO ON MY RADAR</p>
+
+                    <div class="sports-tags">
+
+                        <span>
+                            <i class="fa-solid fa-basketball"></i>
+                            <a href="https://www.instagram.com/p/CtCwzJTvDWn/?img_index=1"> Basketball</a>
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-hockey-puck"></i>
+                            <a href="https://www.instagram.com/stories/highlights/18048921116686707/"> Ice Hockey </a>
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-football"></i>
+                            <a href="https://www.instagram.com/stories/highlights/18048921116686707/"> American Football
+                            </a>
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-ticket"></i>
+                            <a href="https://www.instagram.com/stories/highlights/17847892116647358/"> Live Events </a>
+                        </span>
+
+
+
+                    </div>
+
                 </div>
+
             </div>
             <figure class="photo lifestyle-photo"
                 style="--photo:url('images/beatriz-santiago-evento-de-automobilismo-paulista.jpg')" role="img"
