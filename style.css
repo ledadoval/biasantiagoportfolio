@@ -5,10 +5,10 @@
 
     --ink: #211D20;
     --paper: #F0EAE2;
-    --red: #8F1838;
+    --red: #750D17;
     --silver: #A5A09B;
     --rose: #D5B7B5;
-    --red-hover: #70132C;
+    --red-hover: #750D17;
 
     --muted: var(--silver);
     --line: #D5B7B540;
@@ -130,7 +130,7 @@ h1 span {
 .hero {
     display: grid;
     max-width: 1600px;
-    margin: auto
+    margin: auto;
     background: var(--ink);
 }
 
@@ -284,7 +284,6 @@ h1 span {
     background: var(--red);
     color: var(--paper);
     font: italic 700 22px/1.2 var(--display);
-    letter-spacing: 3px;
     padding: 13px 0;
     text-align: center;
     border-top: 0;
@@ -391,7 +390,7 @@ h1 span {
     color: var(--paper);
 
     transform: translateY(-4px);
-    box-shadow: 0 5px 12px rgba(143, 24, 56, 0.15);
+    box-shadow: 0 5px 12px rgba(117, 13, 23, 0.15);
 }
 
 /* Efeito ao tocar */
@@ -516,7 +515,7 @@ h1 span {
 }
 
 .contact .eyebrow {
-    color: #70132C;
+    color: #750D17;
     margin-bottom: 15px;
 }
 
@@ -538,7 +537,6 @@ h1 span {
     line-height: 1.6;
     margin: 0 auto;
 }
-
 
 
 /* BOTÕES DE CONTATO */
@@ -569,7 +567,7 @@ h1 span {
 
     background: transparent;
     border: 1px solid var(--rose);
-    color: #70132C !important;
+    color: #750D17 !important;
 
     font-size: 18px;
 
@@ -586,12 +584,12 @@ h1 span {
 }
 
 .contact .contact-btn:hover {
-    background: #70132C !important;
-    border-color: #70132C;
+    background: #750D17 !important;
+    border-color: #750D17;
     color: white !important;
 
     transform: translateY(-4px);
-    box-shadow: 0 5px 15px #8F183820;
+    box-shadow: 0 5px 15px #750D1720;
 }
 
 
@@ -609,9 +607,6 @@ h1 span {
     }
 
     .contact .contact-links {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
         gap: 10px;
         margin-top: 22px;
     }
@@ -624,9 +619,6 @@ h1 span {
         flex: 0 0 48px;
     }
 
-    .contact .contact-btn i {
-        font-size: 18px;
-    }
 
 }
 
@@ -644,7 +636,6 @@ h1 span {
     }
 
 }
-
 
 
 /* =====================================
@@ -733,30 +724,12 @@ h1 span {
 }
 
 @media(max-width:900px) {
-    .header {
-        padding: 12px 5%
-    }
 
-    .menu-toggle {
-        display: block
-    }
 
     .navigation {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: var(--ink);
-        padding: 22px 6%;
-        flex-direction: column;
-        align-items: stretch;
         border-bottom: 1px solid var(--line)
     }
 
-    .navigation.is-open {
-        display: flex
-    }
 
     .menu-toggle[aria-expanded=true] span:first-child {
         transform: translateY(4px) rotate(45deg)
@@ -787,7 +760,6 @@ h1 span {
 
 @media(max-width:620px) {
 
-    .hero,
     .about,
     .lifestyle {
         grid-template-columns: 1fr
@@ -816,9 +788,6 @@ h1 span {
         flex-wrap: wrap
     }
 
-    .footer:before {
-        display: none
-    }
 
     .footer p {
         order: 3;
@@ -1143,7 +1112,6 @@ h1 span {
 }
 
 
-
 /* =====================================
    PARCERIAS
 ===================================== */
@@ -1405,11 +1373,11 @@ h1 span {
 
     0%,
     100% {
-        box-shadow: 0 0 0 0 rgba(143, 24, 56, 0.4);
+        box-shadow: 0 0 0 0 rgba(117, 13, 23, 0.4);
     }
 
     60% {
-        box-shadow: 0 0 0 12px rgba(143, 24, 56, 0);
+        box-shadow: 0 0 0 12px rgba(117, 13, 23, 0);
     }
 }
 
@@ -1577,7 +1545,6 @@ body {
 
 .eyebrow,
 .hero-kicker,
-.navigation,
 .button,
 .tags,
 .sports-tags,
@@ -1684,7 +1651,7 @@ body {
     overflow: hidden;
 
     background: radial-gradient(ellipse at center,
-            #50313b,
+            rgba(117, 13, 23, 0.45),
             var(--ink) 75%);
 }
 
@@ -2344,7 +2311,6 @@ body {
 }
 
 
-
 /* =====================================
    CONTEÚDOS EM DESTAQUE
 ===================================== */
@@ -2512,7 +2478,6 @@ body {
     line-height: 1.5;
     margin-bottom: 16px;
 }
-
 
 
 /* FORMATOS DE CONTEÚDO */
@@ -2934,8 +2899,8 @@ body {
 .bia-pass-stage {
     --pass-width: 285px;
     --pass-height: 425px;
-    --pass-light: #B94D70;
-    --pass-dark: #70132C;
+    --pass-light: #750D17;
+    --pass-dark: #750D17;
 
     position: relative;
 
@@ -2952,8 +2917,8 @@ body {
 
     background: radial-gradient(
     ellipse at 50% 50%,
-    rgba(143, 24, 56, 0.22) 0%,
-    rgba(143, 24, 56, 0.10) 30%,
+    rgba(117, 13, 23, 0.22) 0%,
+    rgba(117, 13, 23, 0.10) 30%,
     transparent 65%
 );
 }
@@ -2972,7 +2937,7 @@ body {
     background: repeating-linear-gradient(
         180deg,
         var(--pass-dark) 0 10px,
-        var(--red) 10px 20px
+        color-mix(in srgb, var(--red) 85%, var(--paper)) 10px 20px
     );
 
     box-shadow: 4px 0 12px #0003;
@@ -3120,9 +3085,9 @@ body {
 
         linear-gradient(
             160deg,
-            var(--pass-light),
+            color-mix(in srgb, var(--red) 82%, var(--paper)),
             var(--red) 55%,
-            var(--pass-dark)
+            color-mix(in srgb, var(--red) 92%, black)
         );
 }
 
@@ -3161,7 +3126,7 @@ body {
     color: var(--paper);
 
     transform: scaleX(1.08);
-    text-shadow: 0 5px 0 #70132C80;
+    text-shadow: 0 5px 0 #750D1780;
 }
 
 .bia-pass-type span {
@@ -3261,7 +3226,7 @@ body {
 
     background: linear-gradient(
         160deg,
-        #35252E,
+        color-mix(in srgb, var(--red) 25%, var(--ink)),
         var(--ink)
     );
 
