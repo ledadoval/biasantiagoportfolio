@@ -29,7 +29,7 @@
             aria-controls="navigation"><span></span><span></span></button>
         <nav id="navigation" class="navigation" aria-label="Menu principal">
             <a href="#about">Meet Bia</a><a href="#paddock">Paddock Diaries</a><a href="#lifestyle">Lifestyle</a><a
-                href="#collabs">Collabs</a><a class="nav-cta" href="#contact">Let's talk ↗</a>
+                href="#collabs">Collabs</a><a href="#contact">Let's talk ↗</a>
         </nav>
     </header>
     <main id="main">
@@ -139,10 +139,16 @@
         </div>
 
         <section id="about" class="section about">
-            <figure class="photo profile-photo"
-                style="--photo:url('images/beatriz-santiago-formula-1.jpg')" role="img"
+            <!--     <figure class="photo profile-photo" style="--photo:url('images/beatriz-santiago-formula-1.jpg')" role="img"
                 aria-label="Espaço para retrato de Beatriz"><span class="photo-placeholder">02 / RETRATO DA
-                    BIA</span><span class="photo-label">MORE THAN A JOB TITLE.</span></figure>
+                    BIA</span><span class="photo-label">MORE THAN A JOB TITLE.</span></figure> -->
+
+            <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="images/capa.jpg">
+
+                <source src="images\beatriz-santiago-automobilismo.mp4" type="video/mp4">
+
+            </video>
+
             <div class="section-copy">
                 <p class="eyebrow">01 / MEET BIA</p>
                 <h2>Muito prazer,<br><em>Bia!</em></h2>
@@ -198,8 +204,6 @@
                         </figure>
                     </a>
 
-                    <h3>São Paulo GP</h3>
-
                     <p>Uma temporada, muitas histórias e a emoção
                         de viver a Fórmula 1 de perto.</p>
 
@@ -216,8 +220,6 @@
                             <span class="photo-label">BACK ON TRACK</span>
                         </figure>
                     </a>
-
-                    <h3>São Paulo GP</h3>
 
                     <p>De volta ao meu lugar favorito.
                         Porque uma corrida nunca é igual à outra.</p>
@@ -236,8 +238,6 @@
                         </figure>
                     </a>
 
-                    <h3>São Paulo GP</h3>
-
                     <p>Mais uma temporada colecionando momentos
                         e experiências no universo das pistas.</p>
 
@@ -255,8 +255,6 @@
                         </figure>
                     </a>
 
-                    <h3>São Paulo GP</h3>
-
                     <p>Uma perspectiva especial da Fórmula 1,
                         vivendo o paddock a convite do Bradesco.</p>
 
@@ -265,7 +263,7 @@
             </div>
 
             <p class="journey-quote">
-                Different seasons. Same passion.
+                Different seasons. <em>Same passion.</em>
             </p>
 
 
@@ -546,16 +544,24 @@
 
             </div>
 
+            <!--
             <p class="sign-off">
                 Okay, that's enough about me… 🏁
-            </p>
+            </p>-->
 
         </section>
 
 
     </main>
-    <footer class="footer"><a class="logo" href="#home">BS<span>.</span></a>
-        <p>© 2026 Beatriz Santiago • São Paulo, Brasil</p><a href="#home">Back to top ↑</a>
+    <footer class="footer">
+
+        <p>© 2026 Beatriz Santiago</p>
+
+        <a href="#" class="back-to-top">
+            Back to top
+            <i class="fa-solid fa-arrow-up"></i>
+        </a>
+
     </footer>
 </body>
 
