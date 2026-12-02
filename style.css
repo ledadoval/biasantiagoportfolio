@@ -3744,6 +3744,7 @@ body {
     }
 }
 
+
 @media (max-width: 620px) {
 
     .hero {
@@ -3752,26 +3753,23 @@ body {
         padding: 0 6%;
     }
 
-    .hero-copy {
-        grid-column: 1;
-        grid-row: 1;
-        padding: 45px 0 30px;
-    }
-
-    .hero h1 {
-        font-size: clamp(38px, 9.5vw, 58px);
-    }
+    /* CREDENCIAL PRIMEIRO */
 
     .bia-pass-stage {
         grid-column: 1;
-        grid-row: 2;
+        grid-row: 1;
 
         --pass-width: 255px;
         --pass-height: 400px;
+
+        padding: 0 0 15px;
+        margin: 0;
+        align-self: start;
     }
 
     .bia-pass-cord {
         height: 65px;
+        margin-top: 0;
     }
 
     .bia-pass-type {
@@ -3782,4 +3780,34 @@ body {
     .bia-pass-type span {
         font-size: 74px;
     }
+
+    /* TEXTO DEPOIS DA CREDENCIAL */
+
+    .hero-copy {
+        grid-column: 1;
+        grid-row: 2;
+
+        padding: 20px 0 40px;
+        margin: 0;
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 9.5vw, 58px);
+        line-height: 1.05;
+    }
+
+    .hero-copy .eyebrow {
+        margin-bottom: 18px;
+    }
+
+    .hero-copy > p:not(.eyebrow) {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .hero .button {
+        margin-top: 22px;
+    }
+
 }
