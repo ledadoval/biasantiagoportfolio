@@ -476,7 +476,31 @@ h1 span {
     color: var(--rose)
 }
 
+.profile-differentials {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #A5A09B80;
+}
 
+.profile-differentials .eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--red);
+    margin-bottom: 12px;
+}
+
+.profile-differentials .tags {
+    margin-top: 0;
+    gap: 8px;
+}
+
+.profile-differentials .tags > span {
+    padding: 7px 12px;
+    font-size: 11px;
+    text-transform: none;
+    letter-spacing: 0;
+}
 
 /* =====================================
    CONTATO — MINIMALISTA
@@ -2842,3 +2866,39 @@ body {
     }
 
 }
+
+
+/* =====================================
+   IDIOMAS — MINIMALISTA
+===================================== */
+
+.languages {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #A5A09B80;
+}
+
+.languages .eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--red);
+    margin-bottom: 12px;
+}
+
+.language-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 14px;
+    color: var(--ink);
+    padding: 4px 0;
+}
+
+.language-item .language-level {
+    color: var(--red);
+    font-weight: 500;
+}
+
