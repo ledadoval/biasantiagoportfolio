@@ -477,27 +477,29 @@ h1 span {
 }
 
 
+
 /* =====================================
-   CONTATO
+   CONTATO — MINIMALISTA
 ===================================== */
 
 .contact {
     background: var(--paper);
     color: var(--ink);
-
     text-align: center;
-    padding-top: 45px;
-    padding-bottom: 45px;
+    padding-top: 50px;
+    padding-bottom: 50px;
 }
 
 .contact .eyebrow {
-    color: var(--red);
+    color: #70132C;
+    margin-bottom: 15px;
 }
 
 .contact h2 {
     font-family: var(--display);
-    font-size: clamp(40px, 5vw, 72px);
+    font-size: clamp(38px, 5vw, 72px);
     font-weight: 400;
+    line-height: 1;
     margin-bottom: 18px;
 }
 
@@ -506,33 +508,38 @@ h1 span {
 }
 
 .contact .contact-description {
-    max-width: 500px;
-    margin: 0 auto;
-
+    color:#211D20 !important;
     font-size: 16px;
     line-height: 1.6;
-    color: var(--ink);
+    margin: 0 auto;
 }
 
 
 /* BOTÕES DE CONTATO */
 
-.contact .contact-btn {
+.contact-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.contact-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
 
-    gap: 10px;
-    padding: 13px 22px;
+    width: 58px;
+    height: 58px;
 
+    padding: 0;
     background: transparent;
     border: 1px solid var(--red);
-    color: var(--red);
+    color: #70132C !important;
 
-    font-family: var(--body);
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.5px;
+    font-size: 24px;
 
     transition:
         background 0.3s ease,
@@ -541,29 +548,11 @@ h1 span {
         box-shadow 0.3s ease;
 }
 
-
-/* EFEITO INTERATIVO */
-
-.contact .contact-btn:hover {
-    background: var(--red);
-    border-color: var(--red);
-    color: var(--paper);
-
+.contact-btn:hover {
+    background: #70132C !important;
+    color: white !important;
     transform: translateY(-4px);
     box-shadow: 0 5px 15px #8F183820;
-}
-
-
-/* FRASE DE ENCERRAMENTO */
-
-.contact .sign-off {
-    font-family: var(--display);
-    font-size: 24px;
-    font-weight: 400;
-    font-style: italic;
-
-    color: var(--red);
-    margin: 25px auto 0;
 }
 
 
@@ -580,11 +569,15 @@ h1 span {
         font-size: 14px;
     }
 
-    .contact .contact-btn {
-        width: auto;
-        min-width: 0;
-        padding: 12px;
-        font-size: 12px;
+    .contact-links {
+        gap: 10px;
+        margin-top: 22px;
+    }
+
+    .contact-btn {
+        width: 48px;
+        height: 48px;
+        font-size: 21px;
     }
 
     .contact .sign-off {
@@ -595,11 +588,11 @@ h1 span {
 
 @media (prefers-reduced-motion: reduce) {
 
-    .contact .contact-btn {
+    .contact-btn {
         transition: none;
     }
 
-    .contact .contact-btn:hover {
+    .contact-btn:hover {
         transform: none;
     }
 
