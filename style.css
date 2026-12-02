@@ -3550,3 +3550,98 @@ body {
     }
 
 }
+
+/* =====================================
+   CREDENCIAL — VERSO COMPACTO
+===================================== */
+
+.bia-pass-back {
+    gap: 8px;
+    padding: 16px 18px;
+}
+
+.bia-pass-profile {
+    gap: 8px;
+    margin: 0;
+}
+
+.bia-pass-profile img {
+    height: 120px;
+}
+
+.bia-pass-profile h3 {
+    font-size: 28px;
+}
+
+.bia-pass-profile p {
+    margin-top: 4px;
+    font-size: 9px;
+}
+
+
+/* EVENTOS E INTERESSES ESPORTIVOS */
+
+.bia-pass-events {
+    margin-top: 2px;
+    padding-top: 10px;
+}
+
+.bia-pass-sports {
+    margin-top: 2px;
+}
+
+.bia-pass-events-label {
+    margin: 0 0 4px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.bia-pass-events p,
+.bia-pass-sports p {
+    margin: 0;
+    font-family: var(--body);
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--paper);
+}
+
+
+/* REDES SOCIAIS */
+
+.bia-pass-socials {
+    margin-top: auto;
+    padding-top: 6px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 620px) {
+
+    .bia-pass-back {
+        padding: 14px;
+        gap: 7px;
+    }
+
+    .bia-pass-profile img {
+        height: 110px;
+    }
+
+    .bia-pass-profile h3 {
+        font-size: 26px;
+    }
+
+    .bia-pass-profile p {
+        font-size: 8px;
+    }
+
+    .bia-pass-events-label {
+        font-size: 9px;
+    }
+
+    .bia-pass-events p,
+    .bia-pass-sports p {
+        font-size: 11px;
+    }
+
+}
