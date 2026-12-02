@@ -34,9 +34,7 @@ html {
 body {
     margin: 0;
     background: var(--ink);
-    color: var(--paper);
-    font-family: var(--body);
-    line-height: 1.65
+    color: var(--paper)
 }
 
 [hidden] {
@@ -88,18 +86,11 @@ button:focus-visible {
     position: sticky;
     top: 0;
     z-index: 20;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 14px 6%;
-    background: #211D20F5;
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(12px)
+    justify-content: space-between
 }
 
 .logo {
     font: italic 800 42px/.85 var(--display);
-    letter-spacing: -2px;
     display: inline-block
 }
 
@@ -110,21 +101,7 @@ h1 span {
 
 .logo small {
     display: block;
-    font: 600 9px/1.8 var(--body);
-    letter-spacing: 2px
-}
-
-.navigation {
-    display: flex;
-    align-items: center;
-    gap: clamp(14px, 2.5vw, 38px);
-    font-size: 13px;
-    font-weight: 600
-}
-
-.navigation a:hover,
-.navigation a.active {
-    color: var(--rose)
+    font: 600 9px/1.8 var(--body)
 }
 
 .nav-cta {
@@ -152,21 +129,16 @@ h1 span {
 
 .hero {
     display: grid;
-    grid-template-columns: 1.05fr .95fr;
-    min-height: min(820px, 90vh);
     max-width: 1600px;
     margin: auto
 }
 
 .hero-copy {
-    padding: clamp(42px, 7vw, 110px) 5vw 65px 6vw;
     align-self: center
 }
 
 .eyebrow {
     font-size: 11px;
-    letter-spacing: 2px;
-    font-weight: 700;
     text-transform: uppercase;
     margin-bottom: 18px
 }
@@ -191,7 +163,6 @@ h1 span {
 
 .hero h1 {
     font: italic 800 clamp(65px, 9.3vw, 158px)/.77 var(--display);
-    letter-spacing: -.035em;
     margin-left: -.035em
 }
 
@@ -329,7 +300,6 @@ h1 span {
 
 .section h2 {
     font: 800 clamp(49px, 7vw, 110px)/.88 var(--display);
-    letter-spacing: -.025em;
     margin-bottom: 26px
 }
 
@@ -370,13 +340,7 @@ h1 span {
 
 .sticker {
     display: inline-block;
-    background: var(--rose);
-    color: var(--ink);
-    padding: 13px 17px;
-    margin: 26px 0 14px;
-    font-weight: 700;
-    transform: rotate(-2deg);
-    box-shadow: 3px 4px 0 var(--ink)
+    font-weight: 700
 }
 
 
@@ -391,7 +355,7 @@ h1 span {
     margin-top: 24px;
 }
 
-.tags > span {
+.tags>span {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -420,7 +384,7 @@ h1 span {
 
 /* Efeito ao passar o mouse */
 
-.tags > span:hover {
+.tags>span:hover {
     background: var(--red);
     border-color: var(--red);
     color: var(--paper);
@@ -431,7 +395,7 @@ h1 span {
 
 /* Efeito ao tocar */
 
-.tags > span:active {
+.tags>span:active {
     transform: scale(0.96);
 }
 
@@ -443,7 +407,7 @@ h1 span {
         gap: 8px;
     }
 
-    .tags > span {
+    .tags>span {
         padding: 8px 12px;
         font-size: 10px;
     }
@@ -454,18 +418,18 @@ h1 span {
 
 @media (prefers-reduced-motion: reduce) {
 
-    .tags > span {
+    .tags>span {
         transition: none;
     }
 
-    .tags > span:hover,
-    .tags > span:active {
+    .tags>span:hover,
+    .tags>span:active {
         transform: none;
     }
 
 }
 
-.paddock .intro,
+.eventos .intro,
 .contact>p:not(.eyebrow) {
     color: var(--paper)
 }
@@ -512,27 +476,135 @@ h1 span {
     color: var(--rose)
 }
 
-.contact {
-    text-align: center;
-    position: relative;
-    overflow: hidden
-}
 
-.contact>p {
-    max-width: 580px;
-    margin-left: auto;
-    margin-right: auto
+/* =====================================
+   CONTATO
+===================================== */
+
+.contact {
+    background: var(--paper);
+    color: var(--ink);
+
+    text-align: center;
+    padding-top: 45px;
+    padding-bottom: 45px;
 }
 
 .contact .eyebrow {
-    color: var(--rose)
+    color: var(--red);
 }
 
-.contact .sign-off {
-    font-style: italic;
-    font-size: 14px;
-    margin-top: 38px
+.contact h2 {
+    font-family: var(--display);
+    font-size: clamp(40px, 5vw, 72px);
+    font-weight: 400;
+    margin-bottom: 18px;
 }
+
+.contact h2 em {
+    color: var(--red);
+}
+
+.contact .contact-description {
+    max-width: 500px;
+    margin: 0 auto;
+
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink);
+}
+
+
+/* BOTÕES DE CONTATO */
+
+.contact .contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+    padding: 13px 22px;
+
+    background: transparent;
+    border: 1px solid var(--red);
+    color: var(--red);
+
+    font-family: var(--body);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* EFEITO INTERATIVO */
+
+.contact .contact-btn:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: var(--paper);
+
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px #8F183820;
+}
+
+
+/* FRASE DE ENCERRAMENTO */
+
+.contact .sign-off {
+    font-family: var(--display);
+    font-size: 24px;
+    font-weight: 400;
+    font-style: italic;
+
+    color: var(--red);
+    margin: 25px auto 0;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 620px) {
+
+    .contact {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .contact .contact-description {
+        font-size: 14px;
+    }
+
+    .contact .contact-btn {
+        width: auto;
+        min-width: 0;
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .contact .sign-off {
+        font-size: 22px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact .contact-btn {
+        transition: none;
+    }
+
+    .contact .contact-btn:hover {
+        transform: none;
+    }
+
+}
+
 
 /* =====================================
    FOOTER — MINIMALIST
@@ -653,14 +725,6 @@ h1 span {
         transform: translateY(-4px) rotate(-45deg)
     }
 
-    .hero {
-        min-height: 0
-    }
-
-    .hero h1 {
-        font-size: clamp(62px, 10vw, 100px)
-    }
-
     .hero-photo {
         min-height: 480px
     }
@@ -683,17 +747,9 @@ h1 span {
 @media(max-width:620px) {
 
     .hero,
-.about,
-.lifestyle {
+    .about,
+    .lifestyle {
         grid-template-columns: 1fr
-    }
-
-    .hero-copy {
-        padding: 48px 6%
-    }
-
-    .hero h1 {
-        font-size: clamp(54px, 15vw, 115px)
     }
 
     .hero-photo {
@@ -715,10 +771,6 @@ h1 span {
         aspect-ratio: 4/5
     }
 
-    .section h2 {
-        font-size: clamp(52px, 12vw, 75px)
-    }
-
     .footer {
         flex-wrap: wrap
     }
@@ -730,10 +782,6 @@ h1 span {
     .footer p {
         order: 3;
         width: 100%
-    }
-
-    .race-content {
-        font-size: 17px
     }
 
     .eyebrow {
@@ -764,60 +812,21 @@ h1 span {
    LET'S TALK - BOTÕES DE CONTATO
 ================================= */
 
-.contact-links {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin-top: 35px;
-}
-
 .contact-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
 
     min-width: 20px;
     /*180px com o escrito*/
-    padding: 16px 25px;
-
-    border: 1px solid var(--silver);
-    background: transparent;
-    color: var(--paper);
-
-    font-family: var(--body);
-    font-size: 21px;
-    font-weight: 600;
     letter-spacing: 1px;
 
     text-decoration: none;
-    transition: all 0.3s ease;
 }
 
 /* Instagram em destaque */
 
-.contact-btn.instagram {
-    background: var(--red);
-    border-color: var(--red);
-    color: var(--paper);
-}
-
 /* Efeito ao passar o mouse */
 
 .contact-btn:hover {
-    background: var(--paper);
-    border-color: var(--paper);
-    color: var(--ink);
-    transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-}
-
-.contact-btn.instagram:hover {
-    background: var(--red-hover);
-    border-color: var(--red-hover);
-    color: var(--paper);
 }
 
 /* Responsividade para celular */
@@ -826,7 +835,6 @@ h1 span {
 
     .contact-links {
         flex-direction: column;
-        gap: 12px;
     }
 
     .contact-btn {
@@ -881,225 +889,199 @@ h1 span {
     }
 }
 
+
 /* =====================================
-   PADDOCK DIARIES
-   MY MOTORSPORT JOURNEY
+   EVENTOS COBERTOS
 ===================================== */
 
-.journey-grid {
+.events {
+    background: var(--ink);
+    color: var(--paper);
+
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.events .eyebrow {
+    color: var(--rose);
+}
+
+.events h2 {
+    font-size: clamp(38px, 5vw, 75px);
+    margin-bottom: 15px;
+}
+
+.events h2 em {
+    color: var(--rose);
+}
+
+.events-intro {
+    font-size: 16px;
+    color: var(--silver);
+    margin-bottom: 30px;
+}
+
+
+/* GALERIA DE EVENTOS */
+
+.events-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 50px;
+    gap: 22px;
 }
 
-.journey-card {
-    position: relative;
+
+/* CARDS */
+
+.event-card {
     min-width: 0;
+
+    border: 1px solid var(--line);
+    background: transparent;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
-.journey-year {
-    display: block;
-    font-family: var(--display);
-    font-size: clamp(42px, 5vw, 76px);
-    font-weight: 800;
-    font-style: italic;
-    line-height: 1;
-    color: var(--rose);
-    border-bottom: 2px solid var(--red);
-    padding-bottom: 15px;
-    margin-bottom: 22px;
-}
-
-.journey-photo {
-    min-height: 0;
-    aspect-ratio: 3 / 4;
-    margin-bottom: 22px;
-    background-position: center;
-    transition: transform 0.4s ease,
-                filter 0.4s ease;
-}
-
-.journey-card:hover .journey-photo {
+.event-card:hover {
     transform: translateY(-5px);
-    filter: brightness(1.08);
+    border-color: var(--rose);
+    box-shadow: 0 10px 25px #0003;
 }
 
-.journey-card h3 {
-    font-size: clamp(25px, 2.5vw, 36px);
+
+/* FOTOGRAFIAS */
+
+.event-photo {
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+
+    background-position: center;
+    border: none;
+
+    transition: filter 0.3s ease;
+}
+
+.event-card:hover .event-photo {
+    filter: brightness(1.1);
+}
+
+
+/* INFORMAÇÕES */
+
+.event-info {
+    padding: 20px 18px;
+}
+
+.event-category {
+    font-family: var(--body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+
+    color: var(--rose);
     margin-bottom: 10px;
 }
 
-.journey-card p {
-    font-size: 14px;
-    line-height: 1.7;
-    color: var(--paper);
-}
-
-.journey-quote {
+.event-info h3 {
     font-family: var(--display);
-    font-size: 30px;
-    font-weight: 700;
-    font-style: italic;
-    text-align: center;
+    font-size: clamp(28px, 2.8vw, 42px);
+    font-weight: 400;
+
     color: var(--paper);
-    margin: 55px 0 0;
+    margin-bottom: 12px;
 }
 
-/* =====================================
-   DIFFERENT GRIDS
-===================================== */
-
-.different-grids {
-    margin-top: 70px;
-    padding-top: 75px;
-    border-top: 1px solid var(--line);
+.event-description {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--silver);
+    margin-bottom: 12px;
 }
 
-.different-grids .eyebrow {
+
+/* LINKS PARA O INSTAGRAM */
+
+.event-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    font-family: var(--body);
+    font-size: 13px;
+    font-weight: 500;
+
     color: var(--rose);
+    padding-bottom: 4px;
+
+    border-bottom: 1px solid transparent;
+
+    transition:
+        color 0.3s ease,
+        border-color 0.3s ease;
 }
 
-.motorsport-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.motorsport-grid .experience {
-    min-width: 0;
-    transition: transform 0.35s ease;
-}
-
-.motorsport-grid .experience:hover {
-    transform: translateY(-6px);
-}
-
-.motorsport-grid .photo {
-    aspect-ratio: 4 / 3;
-    min-height: 0;
-    background-position: center;
-    margin-bottom: 22px;
-}
-
-.motorsport-grid .experience h3 {
-    font-size: clamp(30px, 3.5vw, 50px);
-}
-
-.motorsport-grid .experience p:last-child {
-    font-size: 15px;
+.event-link:hover {
     color: var(--paper);
+    border-color: var(--rose);
 }
 
-/* =====================================
-   INSTAGRAM / RACE DIARIES
-===================================== */
-
-.diaries-social {
-    text-align: center;
-    padding: 50px 25px;
-    margin-top: 65px;
-    border: 1px solid var(--line);
-    background: #D5B7B503;
+.event-link i {
+    font-size: 16px;
 }
 
-.diaries-social .eyebrow {
-    color: var(--rose);
-}
 
-.diaries-social h3 {
-    font-size: clamp(32px, 4vw, 55px);
-}
+/* RESPONSIVIDADE */
 
-.diaries-social p:not(.eyebrow) {
-    color: var(--paper);
-    max-width: 500px;
-    margin: 0 auto;
-}
+@media (max-width: 1000px) {
 
-.diaries-social .button {
-    gap: 14px;
-    margin-top: 25px;
-    background: transparent;
-    border: 1px solid var(--red);
-}
-
-.diaries-social .button:hover {
-    background: var(--red);
-}
-
-.diaries-social .button i {
-    font-size: 19px;
-}
-
-/* =====================================
-   RESPONSIVIDADE
-===================================== */
-
-@media (max-width: 900px) {
-
-    .journey-grid {
+    .events-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 35px 22px;
-    }
-
-    .motorsport-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
     }
 
 }
 
 @media (max-width: 620px) {
 
-    .journey-grid {
-        gap: 28px 15px;
-        margin-top: 35px;
+    .events {
+        padding-top: 35px;
+        padding-bottom: 35px;
     }
 
-    .journey-year {
-        font-size: 48px;
-        margin-bottom: 15px;
+    .events-grid {
+        gap: 12px;
     }
 
-    .journey-card h3 {
-        font-size: 26px;
+    .events h2 {
+        font-size: 42px;
     }
 
-    .journey-card p {
-        font-size: 12px;
+    .events-intro {
+        font-size: 14px;
+        margin-bottom: 22px;
     }
 
-    .journey-photo {
-        margin-bottom: 15px;
+    .event-info {
+        padding: 14px 12px;
     }
 
-    .journey-photo .photo-label {
-        display: none;
+    .event-info h3 {
+        font-size: 27px;
     }
 
-    .journey-quote {
-        margin-top: 40px;
+    .event-category {
+        font-size: 9px;
+        letter-spacing: 0.7px;
     }
 
-    .different-grids {
-        margin-top: 45px;
-        padding-top: 45px;
+    .event-description {
+        font-size: 11px;
     }
 
-    .motorsport-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .diaries-social {
-        margin-top: 45px;
-        padding: 35px 15px;
-    }
-
-    .diaries-social .button {
-        justify-content: center;
-        flex-wrap: wrap;
+    .event-link {
         font-size: 11px;
     }
 
@@ -1107,27 +1089,30 @@ h1 span {
 
 @media (prefers-reduced-motion: reduce) {
 
-    .journey-photo,
-    .motorsport-grid .experience {
+    .event-card,
+    .event-photo,
+    .event-link {
         transition: none;
     }
 
-    .journey-card:hover .journey-photo,
-    .motorsport-grid .experience:hover {
+    .event-card:hover {
         transform: none;
     }
 
 }
 
+
+
 /* =====================================
-   LET'S COLLABORATE + WHY ME
+   PARCERIAS
 ===================================== */
 
 .collabs-unified {
     background: var(--ink);
     color: var(--paper);
-    padding-top: 65px;
-    padding-bottom: 65px;
+
+    padding-top: 45px;
+    padding-bottom: 45px;
 }
 
 .collabs-unified .eyebrow {
@@ -1135,8 +1120,10 @@ h1 span {
 }
 
 .collabs-unified h2 {
-    font-size: clamp(45px, 6vw, 90px);
-    margin-bottom: 25px;
+    font-family: var(--display);
+    font-size: clamp(38px, 5vw, 72px);
+    font-weight: 400;
+    margin-bottom: 15px;
 }
 
 .collabs-unified h2 em {
@@ -1144,67 +1131,106 @@ h1 span {
 }
 
 .collabs-description {
-    max-width: 850px;
+    max-width: 650px;
     color: var(--paper);
     font-size: 16px;
-    line-height: 1.7;
+    line-height: 1.6;
 }
 
-/* CARDS DE COLABORAÇÃO */
+
+/* GRID DE PARCERIAS */
 
 .collabs-unified .collab-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 18px;
-    margin-top: 35px;
+
+    margin-top: 30px;
 }
+
+
+/* CARDS */
 
 .collabs-unified .collab-grid article {
-    padding: 25px 20px;
+    min-width: 0;
+    padding: 24px 20px;
+
     background: transparent;
     border: 1px solid var(--line);
-    transition: all 0.3s ease;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
 }
 
-.collabs-unified .collab-grid article i {
-    display: block;
-    font-size: 27px;
-    color: var(--rose);
+
+/* ÍCONES E NUMERAÇÃO */
+
+.collab-icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
     margin-bottom: 20px;
 }
 
+.collabs-unified .collab-icon i {
+    font-size: 25px;
+    color: var(--rose);
+    margin: 0;
+}
+
+.collab-icon span {
+    font-family: var(--display);
+    font-size: 17px;
+    font-style: italic;
+    color: var(--silver);
+}
+
+
+/* TEXTOS */
+
 .collabs-unified .collab-grid article h3 {
-    font-size: clamp(24px, 2.4vw, 34px);
+    font-family: var(--display);
+    font-size: clamp(24px, 2.3vw, 32px);
+    font-weight: 400;
+    line-height: 1.1;
+
     margin-bottom: 12px;
 }
 
 .collabs-unified .collab-grid article p {
-    color: var(--paper);
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.6;
+    color: var(--silver);
 }
 
-/* EFEITO HOVER */
+
+/* EFEITO INTERATIVO */
 
 .collabs-unified .collab-grid article:hover {
-    transform: translateY(-5px);
+    background: var(--red);
     border-color: var(--red);
-    background: #D5B7B506;
+    color: var(--paper);
+
+    transform: translateY(-5px);
 }
 
-/* ENCERRAMENTO DA SEÇÃO */
+.collabs-unified .collab-grid article:hover p,
+.collabs-unified .collab-grid article:hover i,
+.collabs-unified .collab-grid article:hover .collab-icon span {
+    color: var(--paper);
+}
+
+
+/* BOTÃO DE CONTATO */
 
 .collabs-footer {
     text-align: center;
-    margin-top: 30px;
+    margin-top: 10px;
 }
 
-.collabs-footer p {
-    margin-top: 18px;
-    color: var(--silver);
-    font-size: 13px;
-    font-style: italic;
-}
 
 /* RESPONSIVIDADE */
 
@@ -1219,20 +1245,17 @@ h1 span {
 @media (max-width: 620px) {
 
     .collabs-unified {
-        padding-top: 45px;
-        padding-bottom: 45px;
+        padding-top: 35px;
+        padding-bottom: 35px;
     }
 
     .collabs-unified .collab-grid {
         gap: 12px;
+        margin-top: 25px;
     }
 
     .collabs-unified .collab-grid article {
-        padding: 20px 15px;
-    }
-
-    .collabs-unified .collab-grid article h3 {
-        font-size: 24px;
+        padding: 18px 14px;
     }
 
     .collabs-unified .collab-grid article p {
@@ -1243,7 +1266,24 @@ h1 span {
         font-size: 14px;
     }
 
+    .collab-icon {
+        margin-bottom: 15px;
+    }
+
 }
+
+@media (prefers-reduced-motion: reduce) {
+
+    .collabs-unified .collab-grid article {
+        transition: none;
+    }
+
+    .collabs-unified .collab-grid article:hover {
+        transform: none;
+    }
+
+}
+
 
 /* =====================================
    FLOATING WHATSAPP
@@ -1321,7 +1361,9 @@ h1 span {
 /* ANIMAÇÃO SUAVE */
 
 @keyframes whatsappPulse {
-    0%, 100% {
+
+    0%,
+    100% {
         box-shadow: 0 0 0 0 rgba(143, 24, 56, 0.4);
     }
 
@@ -1437,35 +1479,16 @@ h1 span {
 
 .logo {
     font-family: var(--display);
-    font-size: 42px;
-    font-weight: 400;
     font-style: normal;
     letter-spacing: -3px;
 }
 
 .logo small {
     font-family: var(--body);
-    font-weight: 600;
-    letter-spacing: 2px;
 }
 
 
 /* NOME PRINCIPAL */
-
-.hero h1 {
-    font-family: var(--display);
-    font-size: clamp(58px, 7.8vw, 135px);
-    font-weight: 400;
-    font-style: normal;
-    line-height: 0.88;
-    letter-spacing: -0.055em;
-}
-
-.hero h1 em {
-    font-weight: 400;
-    font-style: italic;
-    color: var(--rose);
-}
 
 
 /* SUBTÍTULO DA CAPA */
@@ -1580,20 +1603,7 @@ body {
 
 /* RESPONSIVIDADE */
 
-@media (max-width: 900px) {
-
-    .hero h1 {
-        font-size: clamp(48px, 8vw, 85px);
-    }
-
-}
-
 @media (max-width: 620px) {
-
-    .hero h1 {
-        font-size: clamp(48px, 12vw, 80px);
-        letter-spacing: -0.05em;
-    }
 
     .section h2 {
         font-size: clamp(38px, 10vw, 62px);
@@ -1629,17 +1639,12 @@ body {
     align-items: center;
     justify-content: center;
 
-    min-height: 570px;
-    padding: 65px 30px;
-
     perspective: 1000px;
     overflow: hidden;
 
-    background: radial-gradient(
-        ellipse at center,
-        #50313b,
-        var(--ink) 75%
-    );
+    background: radial-gradient(ellipse at center,
+            #50313b,
+            var(--ink) 75%);
 }
 
 
@@ -1650,11 +1655,9 @@ body {
     position: absolute;
     inset: 0;
 
-    background: repeating-linear-gradient(
-        130deg,
-        transparent 0 38px,
-        #D5B7B50b 39px 40px
-    );
+    background: repeating-linear-gradient(130deg,
+            transparent 0 38px,
+            #D5B7B50b 39px 40px);
 
     pointer-events: none;
 }
@@ -1664,8 +1667,6 @@ body {
 
 .access-pass {
     position: relative;
-
-    width: clamp(220px, 23vw, 310px);
     padding: 20px;
 
     background: var(--paper);
@@ -1688,7 +1689,8 @@ body {
 
 @keyframes passFloat {
 
-    0%, 100% {
+    0%,
+    100% {
         translate: 0 -8px;
         rotate: -2deg;
     }
@@ -1771,12 +1773,10 @@ body {
     left: -40%;
     width: 40%;
 
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #D5B7B52b,
-        transparent
-    );
+    background: linear-gradient(90deg,
+            transparent,
+            #D5B7B52b,
+            transparent);
 
     animation: passScan 4s linear infinite;
     pointer-events: none;
@@ -1830,15 +1830,13 @@ body {
 .pass-barcode {
     height: 35px;
 
-    background: repeating-linear-gradient(
-        90deg,
-        var(--ink) 0 2px,
-        transparent 2px 5px,
-        var(--ink) 5px 6px,
-        transparent 6px 9px,
-        var(--ink) 9px 12px,
-        transparent 12px 15px
-    );
+    background: repeating-linear-gradient(90deg,
+            var(--ink) 0 2px,
+            transparent 2px 5px,
+            var(--ink) 5px 6px,
+            transparent 6px 9px,
+            var(--ink) 9px 12px,
+            transparent 12px 15px);
 }
 
 
@@ -1864,26 +1862,12 @@ body {
 @media (max-width: 900px) {
 
     .pass-stage {
-        min-height: 480px;
         padding: 45px 25px;
-    }
-
-    .access-pass {
-        width: 240px;
     }
 
 }
 
 @media (max-width: 620px) {
-
-    .pass-stage {
-        min-height: 470px;
-        padding: 50px 25px;
-    }
-
-    .access-pass {
-        width: 230px;
-    }
 
     .pass-name {
         font-size: 40px;
@@ -2068,5 +2052,800 @@ body {
 }
 
 
+/* =====================================
+   ALCANCE E AUDIÊNCIA
+===================================== */
+
+.audience {
+    background: var(--paper);
+    color: var(--ink);
+
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.audience .eyebrow {
+    color: var(--red);
+    margin-bottom: 15px;
+}
+
+.audience h2 {
+    font-family: var(--display);
+    font-size: clamp(36px, 4.5vw, 65px);
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.audience h2 em {
+    color: var(--red);
+}
 
 
+/* INDICADORES PRINCIPAIS */
+
+.audience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.audience-stat {
+    min-width: 0;
+    border-top: 1px solid var(--red);
+    padding: 18px 0 10px;
+
+    transition: transform 0.3s ease;
+}
+
+.audience-stat strong {
+    display: block;
+
+    font-family: var(--display);
+    font-size: clamp(40px, 4.8vw, 75px);
+    font-weight: 400;
+    font-variant-numeric: lining-nums tabular-nums;
+
+    line-height: 1;
+    letter-spacing: -2px;
+
+    color: var(--red);
+    margin-bottom: 10px;
+}
+
+.audience-stat h3 {
+    font-family: var(--body);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0;
+    margin-bottom: 6px;
+}
+
+.stat-growth {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    font-size: 12px;
+    color: var(--red);
+}
+
+
+/* INTERAÇÃO */
+
+.audience-stat:hover {
+    transform: translateY(-5px);
+}
+
+
+/* INDICADORES COMPLEMENTARES */
+
+.audience-details {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    margin-top: 25px;
+    padding: 20px 0;
+
+    border-top: 1px solid var(--silver);
+    border-bottom: 1px solid var(--silver);
+}
+
+.audience-details article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 5px 10px;
+    gap: 6px;
+
+    border-right: 1px solid #A5A09B50;
+
+    transition: transform 0.3s ease;
+}
+
+.audience-details article:last-child {
+    border-right: none;
+}
+
+.audience-details article:hover {
+    transform: translateY(-4px);
+}
+
+.audience-details i {
+    color: var(--red);
+    font-size: 19px;
+    margin-bottom: 3px;
+}
+
+.audience-details strong {
+    font-family: var(--display);
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--ink);
+}
+
+.audience-details span {
+    font-size: 12px;
+    text-align: center;
+}
+
+
+/* PERFIL E FONTE DOS DADOS */
+
+.audience-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-top: 18px;
+
+    font-family: var(--body);
+    font-size: 12px;
+}
+
+.audience-footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--red);
+    font-weight: 600;
+}
+
+.audience-footer a:hover {
+    text-decoration: underline;
+}
+
+.audience-footer>span {
+    color: #69615F;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .audience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+}
+
+@media (max-width: 620px) {
+
+    .audience {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .audience-grid {
+        gap: 20px;
+    }
+
+    .audience-stat strong {
+        font-size: clamp(34px, 9vw, 45px);
+    }
+
+    .audience-stat h3 {
+        font-size: 14px;
+    }
+
+    .stat-growth {
+        font-size: 10px;
+    }
+
+    .audience-details {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px 8px;
+    }
+
+    .audience-details article {
+        border-right: none;
+        padding: 5px;
+    }
+
+    .audience-details strong {
+        font-size: 25px;
+    }
+
+    .audience-details span {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    .audience-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        font-size: 11px;
+    }
+
+}
+
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .audience-stat,
+    .audience-details article {
+        transition: none;
+    }
+
+    .audience-stat:hover,
+    .audience-details article:hover {
+        transform: none;
+    }
+
+}
+
+
+
+/* =====================================
+   CONTEÚDOS EM DESTAQUE
+===================================== */
+
+.contents {
+    background: var(--paper);
+    color: var(--ink);
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.contents .eyebrow {
+    color: var(--red);
+}
+
+.contents h2 {
+    font-size: clamp(38px, 5vw, 72px);
+    margin-bottom: 15px;
+}
+
+.contents h2 em {
+    color: var(--red);
+}
+
+.contents-intro {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+
+/* GRID DE PUBLICAÇÕES */
+
+.contents-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* CARD */
+
+.content-card {
+    min-width: 0;
+    border: 1px solid #A5A09B65;
+    background: transparent;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.content-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--red);
+    box-shadow: 0 10px 25px #211D2010;
+}
+
+
+/* CAPA DA PUBLICAÇÃO */
+
+.content-cover {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+.content-photo {
+    min-height: 0;
+    aspect-ratio: 4 / 5;
+    border: none;
+    background-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.content-cover:hover .content-photo {
+    transform: scale(1.05);
+}
+
+
+/* TIPO DE CONTEÚDO */
+
+.content-type {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 6px 10px;
+
+    background: var(--ink);
+    color: var(--paper);
+
+    font-family: var(--body);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* BOTÃO DE REPRODUÇÃO */
+
+.content-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+    border: 1px solid var(--paper);
+
+    background: #211D2055;
+    backdrop-filter: blur(5px);
+
+    color: var(--paper);
+    font-size: 18px;
+
+    transform: translate(-50%, -50%);
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.content-cover:hover .content-play {
+    background: var(--red);
+    border-color: var(--red);
+    transform: translate(-50%, -50%) scale(1.12);
+}
+
+
+/* INFORMAÇÕES */
+
+.content-info {
+    padding: 20px;
+}
+
+.content-category {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: var(--red);
+    margin-bottom: 8px;
+}
+
+.content-info h3 {
+    font-family: var(--display);
+    font-size: clamp(25px, 2.5vw, 36px);
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 10px;
+}
+
+.content-description {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+
+
+/* FORMATOS DE CONTEÚDO */
+
+.content-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+
+    padding: 15px 0;
+
+    border-top: 1px solid #A5A09B60;
+    border-bottom: 1px solid #A5A09B60;
+}
+
+.content-tags span {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 6px 12px;
+
+    background: #D5B7B530;
+    border: 1px solid var(--rose);
+    color: var(--red);
+
+    font-family: var(--body);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.content-tags span:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: var(--paper);
+}
+
+@media (max-width: 620px) {
+
+    .content-tags {
+        gap: 6px;
+    }
+
+    .content-tags span {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+
+}
+
+
+/* LINK DA PUBLICAÇÃO */
+
+.content-link {
+    display: inline-block;
+
+    color: var(--red);
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-top: 15px;
+    padding-bottom: 3px;
+
+    border-bottom: 1px solid transparent;
+
+    transition: border-color 0.3s ease;
+}
+
+.content-link:hover {
+    border-color: var(--red);
+}
+
+
+/* INSTAGRAM */
+
+.contents-footer {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.contents-footer .button {
+    background: transparent;
+    border: 1px solid var(--red);
+    color: var(--red);
+}
+
+.contents-footer .button:hover {
+    background: var(--red);
+    color: var(--paper);
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .contents-grid {
+        gap: 15px;
+    }
+
+    .content-info {
+        padding: 15px;
+    }
+
+}
+
+@media (max-width: 620px) {
+
+    .contents {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .contents-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .content-photo {
+        aspect-ratio: 4 / 3;
+    }
+
+    .content-info h3 {
+        font-size: 30px;
+    }
+
+    .content-info {
+        padding: 18px;
+    }
+
+    .contents-intro {
+        font-size: 14px;
+    }
+
+    .contents-footer .button {
+        font-size: 11px;
+        gap: 10px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .content-card:hover {
+        transform: none;
+    }
+
+    .content-cover:hover .content-photo {
+        transform: none;
+    }
+
+}
+
+
+/* =====================================
+   PARCERIAS — BOTÕES DE CONTATO
+===================================== */
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+    padding: 12px 22px;
+
+    background: transparent;
+    border: 1px solid var(--rose);
+    color: var(--rose);
+
+    font-family: var(--body);
+    font-size: 13px;
+    font-weight: 500;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.contact-btn i {
+    font-size: 18px;
+}
+
+.contact-btn.instagram {
+    background: var(--red);
+    border-color: var(--red);
+    color: var(--paper);
+}
+
+.contact-btn:hover {
+    background: var(--rose);
+    border-color: var(--rose);
+    color: var(--ink);
+    transform: translateY(-4px);
+}
+
+.contact-btn.instagram:hover {
+    background: var(--red-hover);
+    border-color: var(--red-hover);
+    color: var(--paper);
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 620px) {
+
+    .contact-links {
+        gap: 8px;
+        margin-top: 22px;
+    }
+
+    .contact-btn {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .contact-btn i {
+        font-size: 16px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact-btn {
+        transition: none;
+    }
+
+    .contact-btn:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =====================================
+   HERO — AJUSTE FINAL
+===================================== */
+
+.hero {
+    grid-template-columns: 1.1fr 0.9fr;
+    min-height: 620px;
+}
+
+.hero-copy {
+    padding: 55px 4vw 55px 6vw;
+}
+
+.hero .eyebrow {
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-family: var(--display);
+    font-size: clamp(48px, 5.8vw, 100px);
+    font-weight: 400;
+    font-style: normal;
+    line-height: 0.98;
+    letter-spacing: -0.045em;
+
+    margin: 0 0 26px;
+}
+
+.hero h1 em {
+    font-weight: 400;
+    font-style: italic;
+    color: var(--rose);
+}
+
+.hero-copy .hero-description {
+    max-width: 490px;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.hero .social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    width: max-content;
+    margin-top: 18px;
+}
+
+.hero .button {
+    display: flex;
+    width: max-content;
+}
+
+.pass-stage {
+    min-height: 620px;
+    padding: 45px 30px;
+}
+
+.access-pass {
+    width: clamp(220px, 20vw, 285px);
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .hero {
+        min-height: 0;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 5.5vw, 65px);
+    }
+
+    .pass-stage {
+        min-height: 480px;
+    }
+
+    .access-pass {
+        width: 230px;
+    }
+
+}
+
+
+/* CELULAR */
+
+@media (max-width: 620px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-copy {
+        padding: 40px 6% 30px;
+    }
+
+    .hero h1 {
+        font-size: clamp(37px, 10vw, 58px);
+        letter-spacing: -0.04em;
+    }
+
+    .hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 20px;
+    }
+
+    .hero-copy .hero-description {
+        font-size: 15px;
+    }
+
+    .pass-stage {
+        min-height: 430px;
+        padding: 40px 20px;
+    }
+
+    .access-pass {
+        width: 220px;
+    }
+
+}
