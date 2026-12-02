@@ -539,31 +539,38 @@ h1 span {
 }
 
 
+
 /* BOTÕES DE CONTATO */
 
-.contact-links {
+.contact .contact-links {
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 14px;
-    margin-top: 25px;
+    gap: 12px;
+    margin-top: 30px;
 }
 
-.contact-btn {
+.contact .contact-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
 
     width: 58px;
     height: 58px;
+    min-width: 58px;
+    max-width: 58px;
+    flex: 0 0 58px;
 
     padding: 0;
+    margin: 0;
+
     background: transparent;
-    border: 1px solid var(--red);
+    border: 1px solid var(--rose);
     color: #70132C !important;
 
-    font-size: 24px;
+    font-size: 18px;
 
     transition:
         background 0.3s ease,
@@ -572,15 +579,22 @@ h1 span {
         box-shadow 0.3s ease;
 }
 
-.contact-btn:hover {
+.contact .contact-btn i {
+    font-size: 18px;
+    color: inherit;
+}
+
+.contact .contact-btn:hover {
     background: #70132C !important;
+    border-color: #70132C;
     color: white !important;
+
     transform: translateY(-4px);
     box-shadow: 0 5px 15px #8F183820;
 }
 
 
-/* RESPONSIVIDADE */
+/* RESPONSIVIDADE — MOBILE */
 
 @media (max-width: 620px) {
 
@@ -593,34 +607,43 @@ h1 span {
         font-size: 14px;
     }
 
-    .contact-links {
+    .contact .contact-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 10px;
         margin-top: 22px;
     }
 
-    .contact-btn {
+    .contact .contact-btn {
         width: 48px;
         height: 48px;
-        font-size: 21px;
+        min-width: 48px;
+        max-width: 48px;
+        flex: 0 0 48px;
     }
 
-    .contact .sign-off {
-        font-size: 22px;
+    .contact .contact-btn i {
+        font-size: 18px;
     }
 
 }
 
+
+/* ACESSIBILIDADE */
+
 @media (prefers-reduced-motion: reduce) {
 
-    .contact-btn {
+    .contact .contact-btn {
         transition: none;
     }
 
-    .contact-btn:hover {
+    .contact .contact-btn:hover {
         transform: none;
     }
 
 }
+
 
 
 /* =====================================
