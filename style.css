@@ -131,6 +131,7 @@ h1 span {
     display: grid;
     max-width: 1600px;
     margin: auto
+    background: var(--ink);
 }
 
 .hero-copy {
@@ -2925,3 +2926,662 @@ body {
     font-weight: 500;
 }
 
+
+/* =====================================
+   BEYOND THE GRID — CREDENCIAL 2026
+===================================== */
+
+.bia-pass-stage {
+    --pass-width: 285px;
+    --pass-height: 425px;
+    --pass-light: #B94D70;
+    --pass-dark: #70132C;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+    padding: 0 20px 28px;
+
+    perspective: 1400px;
+    overflow: hidden;
+
+    background: radial-gradient(
+    ellipse at 50% 50%,
+    rgba(143, 24, 56, 0.22) 0%,
+    rgba(143, 24, 56, 0.10) 30%,
+    transparent 65%
+);
+}
+
+
+/* =====================================
+   CORDÃO E CLIPE
+===================================== */
+
+.bia-pass-cord {
+    position: relative;
+
+    width: 26px;
+    height: 110px;
+
+    background: repeating-linear-gradient(
+        180deg,
+        var(--pass-dark) 0 10px,
+        var(--red) 10px 20px
+    );
+
+    box-shadow: 4px 0 12px #0003;
+
+    transform-origin: top center;
+
+    animation: biaCordSwing 4s ease-in-out infinite;
+
+    z-index: 2;
+}
+
+.bia-pass-clip {
+    position: relative;
+
+    width: 34px;
+    height: 23px;
+    margin-top: -2px;
+
+    background: linear-gradient(
+        180deg,
+        #E7E2DF,
+        #A5A09B
+    );
+
+    border-radius: 4px 4px 7px 7px;
+
+    box-shadow: 0 3px 8px #0005;
+
+    z-index: 3;
+}
+
+@keyframes biaCordSwing {
+
+    0%, 100% {
+        transform: rotate(-2deg);
+    }
+
+    50% {
+        transform: rotate(2deg);
+    }
+
+}
+
+
+/* =====================================
+   ESTRUTURA E INTERAÇÃO 3D
+===================================== */
+
+.bia-pass-tilt {
+    width: var(--pass-width);
+    max-width: 100%;
+    margin-top: -5px;
+
+    cursor: pointer;
+
+    transform-style: preserve-3d;
+
+    transform:
+        rotateX(var(--rx, 0deg))
+        rotateY(var(--ry, 0deg));
+
+    transition: transform 0.15s ease-out;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+.bia-pass-tilt:focus-visible {
+    outline: 2px solid var(--rose);
+    outline-offset: 7px;
+    border-radius: 16px;
+}
+
+
+/* ROTAÇÃO */
+
+.bia-pass-inner {
+    position: relative;
+
+    display: grid;
+    width: 100%;
+
+    transform-style: preserve-3d;
+
+    transition:
+        transform 0.8s
+        cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.bia-pass-tilt.is-flipped .bia-pass-inner {
+    transform: rotateY(180deg);
+}
+
+
+/* FACES */
+
+.bia-pass-face {
+    position: relative;
+
+    grid-area: 1 / 1;
+
+    min-width: 0;
+    min-height: var(--pass-height);
+
+    border-radius: 16px;
+    overflow: hidden;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    box-shadow:
+        0 24px 50px #0008,
+        inset 0 0 0 1px #FFFFFF15;
+}
+
+
+/* IMPEDIR INTERAÇÃO COM O LADO OCULTO */
+
+.bia-pass-tilt:not(.is-flipped) .bia-pass-back,
+.bia-pass-tilt.is-flipped .bia-pass-front {
+    pointer-events: none;
+}
+
+
+/* =====================================
+   FRENTE — MEDIA PASS
+===================================== */
+
+.bia-pass-front {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 20px;
+
+    color: var(--paper);
+    text-align: center;
+
+    background:
+
+        repeating-conic-gradient(
+            from 0deg at 50% 37%,
+            #F0EAE233 0deg 3deg,
+            transparent 3deg 9deg
+        ),
+
+        linear-gradient(
+            160deg,
+            var(--pass-light),
+            var(--red) 55%,
+            var(--pass-dark)
+        );
+}
+
+
+/* ABERTURA SUPERIOR */
+
+.bia-pass-hole {
+    flex-shrink: 0;
+
+    width: 54px;
+    height: 9px;
+
+    margin: 0 auto;
+
+    border-radius: 10px;
+    background: #211D2080;
+
+    box-shadow: inset 0 1px 4px #0006;
+}
+
+
+/* TIPOGRAFIA ESPORTIVA */
+
+.bia-pass-type {
+    margin-top: 70px;
+
+    font-family: var(--racing);
+    font-size: 76px;
+    font-weight: 900;
+    font-style: italic;
+
+    line-height: 0.82;
+    letter-spacing: -2px;
+    text-align: center;
+
+    color: var(--paper);
+
+    transform: scaleX(1.08);
+    text-shadow: 0 5px 0 #70132C80;
+}
+
+.bia-pass-type span {
+    display: block;
+
+    font-size: 88px;
+    margin-top: 7px;
+}
+
+
+/* ANO */
+
+.bia-pass-year {
+    margin-top: 20px;
+
+    font-family: var(--racing);
+    font-size: 38px;
+    font-weight: 800;
+    font-style: italic;
+
+    letter-spacing: 5px;
+    line-height: 1;
+
+    color: var(--paper);
+}
+
+
+/* RODAPÉ DA FRENTE */
+
+.bia-pass-front-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 12px;
+    width: 100%;
+
+    margin-top: auto;
+    padding-top: 30px;
+}
+
+
+/* LOGOTIPO */
+
+.bia-pass-brand {
+    font-family: var(--display);
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: -2px;
+
+    line-height: 0.9;
+    text-align: left;
+}
+
+.bia-pass-brand > span {
+    color: var(--rose);
+}
+
+.bia-pass-brand small {
+    display: block;
+
+    margin-top: 10px;
+
+    font-family: var(--body);
+    font-size: 9px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+
+/* INSTRUÇÃO */
+
+.bia-pass-hint {
+    font-family: var(--body);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    line-height: 1.5;
+    text-align: right;
+}
+
+
+/* =====================================
+   VERSO — IDENTIFICAÇÃO PROFISSIONAL
+===================================== */
+
+.bia-pass-back {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+    padding: 18px;
+
+    color: var(--paper);
+
+    background: linear-gradient(
+        160deg,
+        #35252E,
+        var(--ink)
+    );
+
+    border-top: 6px solid var(--red);
+
+    transform: rotateY(180deg);
+}
+
+.bia-pass-back .bia-pass-hole {
+    background: #A5A09B30;
+}
+
+
+/* IDENTIDADE DO VERSO */
+
+.bia-pass-back-brand {
+    font-family: var(--body);
+    font-size: 9px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+    text-align: center;
+
+    color: var(--rose);
+}
+
+
+/* =====================================
+   FOTO E IDENTIFICAÇÃO
+===================================== */
+
+.bia-pass-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 12px;
+    margin: 2px 0;
+
+    text-align: center;
+}
+
+.bia-pass-profile img {
+    display: block;
+
+    width: 100%;
+    height: 175px;
+
+    object-fit: cover;
+    object-position: center 35%;
+
+    border: 1px solid var(--line);
+    border-radius: 6px;
+}
+
+.bia-pass-profile h3 {
+    margin: 0;
+
+    font-family: var(--display);
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+
+    color: var(--paper);
+}
+
+.bia-pass-profile p {
+    margin: 7px 0 0;
+
+    font-family: var(--body);
+    font-size: 9px;
+    font-weight: 600;
+
+    letter-spacing: 0.8px;
+    line-height: 1.5;
+    text-transform: uppercase;
+
+    color: var(--rose);
+}
+
+
+/* =====================================
+   EVENTOS COBERTOS
+===================================== */
+
+.bia-pass-events {
+    margin-top: 3px;
+    padding-top: 12px;
+
+    border-top: 1px solid var(--line);
+}
+
+.bia-pass-events-label {
+    margin: 0 0 6px;
+
+    font-family: var(--body);
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+
+    color: var(--rose);
+}
+
+.bia-pass-events p {
+    margin: 0;
+
+    font-family: var(--body);
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: var(--paper);
+}
+
+
+/* =====================================
+   BOTÕES DE CONTATO
+===================================== */
+
+.bia-pass-socials {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.bia-pass-socials a {
+    flex: 1;
+    min-width: 0;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 5px;
+
+    border-radius: 30px;
+    background: #FFFFFF15;
+    color: var(--paper);
+
+    font-family: var(--body);
+    font-size: 11px;
+    font-weight: 600;
+
+    text-align: center;
+    white-space: nowrap;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+
+/* INSTAGRAM EM DESTAQUE */
+
+.bia-pass-socials a.bia-pass-social-primary {
+    background: var(--red);
+    color: var(--paper);
+}
+
+
+/* INTERAÇÃO */
+
+.bia-pass-socials a:hover {
+    background: var(--rose);
+    color: var(--ink);
+}
+
+.bia-pass-socials a.bia-pass-social-primary:hover {
+    background: var(--red-hover);
+    color: var(--paper);
+}
+
+
+/* =====================================
+   BOTÃO PARA VIRAR A CREDENCIAL
+===================================== */
+
+.bia-pass-toggle {
+    margin-top: 25px;
+    padding: 9px 20px;
+
+    border: 1px solid #D5B7B560;
+    border-radius: 30px;
+
+    background: transparent;
+    color: var(--rose);
+
+    font-family: var(--body);
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.bia-pass-toggle:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: var(--paper);
+}
+
+
+/* =====================================
+   RESPONSIVIDADE — TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .bia-pass-stage {
+        --pass-width: 270px;
+        --pass-height: 415px;
+    }
+
+    .bia-pass-type {
+        font-size: 70px;
+    }
+
+    .bia-pass-type span {
+        font-size: 80px;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVIDADE — MOBILE
+===================================== */
+
+@media (max-width: 620px) {
+
+    .bia-pass-stage {
+        --pass-width: 255px;
+        --pass-height: 400px;
+
+        padding: 0 15px 30px;
+    }
+
+    .bia-pass-cord {
+        height: 75px;
+        width: 23px;
+    }
+
+    .bia-pass-type {
+        font-size: 64px;
+        margin-top: 60px;
+    }
+
+    .bia-pass-type span {
+        font-size: 74px;
+    }
+
+    .bia-pass-year {
+        font-size: 32px;
+    }
+
+    .bia-pass-back {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .bia-pass-profile img {
+        height: 155px;
+    }
+
+    .bia-pass-profile h3 {
+        font-size: 26px;
+    }
+
+    .bia-pass-profile p {
+        font-size: 8px;
+    }
+
+    .bia-pass-events-label {
+        font-size: 9px;
+    }
+
+    .bia-pass-events p {
+        font-size: 11px;
+    }
+
+    .bia-pass-socials {
+        gap: 6px;
+    }
+
+    .bia-pass-socials a {
+        font-size: 10px;
+        padding: 8px 4px;
+    }
+
+    .bia-pass-toggle {
+        margin-top: 22px;
+    }
+
+}
+
+
+/* =====================================
+   ACESSIBILIDADE
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .bia-pass-cord {
+        animation: none;
+    }
+
+    .bia-pass-inner,
+    .bia-pass-tilt,
+    .bia-pass-toggle,
+    .bia-pass-socials a {
+        transition: none;
+    }
+
+}

@@ -110,3 +110,167 @@ if ('IntersectionObserver' in window) {
 
 })();
 
+
+/* =====================================
+   BEYOND THE GRID — CREDENCIAL
+===================================== */
+
+(() => {
+
+    const credential =
+        document.getElementById("biaCredential");
+
+    const toggle =
+        document.getElementById("biaCredentialToggle");
+
+    const hint =
+        document.getElementById("biaPassHint");
+
+    if (!credential || !toggle) return;
+
+    const front = credential.querySelector(
+        ".bia-pass-front"
+    );
+
+    const back = credential.querySelector(
+        ".bia-pass-back"
+    );
+
+    if (!front || !back) return;
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    );
+
+    const hasMouse = window.matchMedia(
+        "(hover: hover) and (pointer: fine)"
+    );
+
+
+    /* ESTADO INICIAL */
+
+    back.inert = true;
+
+    if (hint && !hasMouse.matches) {
+
+        hint.innerHTML =
+            "TOQUE PARA<br>VIRAR ↻";
+
+    }
+
+
+    /* VIRAR A CREDENCIAL */
+
+    function flipCredential() {
+
+        const flipped = credential.classList.toggle(
+            "is-flipped"
+        );
+
+        credential.setAttribute(
+            "aria-pressed",
+            String(flipped)
+        );
+
+        toggle.setAttribute(
+            "aria-pressed",
+            String(flipped)
+        );
+
+        front.setAttribute(
+            "aria-hidden",
+            String(flipped)
+        );
+
+        back.setAttribute(
+            "aria-hidden",
+            String(!flipped)
+        );
+
+        front.inert = flipped;
+        back.inert = !flipped;
+
+        toggle.textContent = flipped
+            ? "Voltar à frente ↻"
+            : "Virar credencial ↻";
+
+    }
+
+
+    /* CLIQUE */
+
+    credential.addEventListener("click", (event) => {
+
+        if (event.target.closest("a")) return;
+
+        flipCredential();
+
+    });
+
+    toggle.addEventListener(
+        "click",
+        flipCredential
+    );
+
+
+    /* TECLADO */
+
+    credential.addEventListener("keydown", (event) => {
+
+        if (event.target !== credential) return;
+
+        if (event.key === "Enter" || event.key === " ") {
+
+            event.preventDefault();
+
+            flipCredential();
+
+        }
+
+    });
+
+
+    /* INCLINAÇÃO 3D */
+
+    credential.addEventListener("pointermove", (event) => {
+
+        if (
+            reducedMotion.matches ||
+            !hasMouse.matches ||
+            event.pointerType !== "mouse"
+        ) return;
+
+        const rect =
+            credential.getBoundingClientRect();
+
+        const x =
+            (event.clientX - rect.left) / rect.width - 0.5;
+
+        const y =
+            (event.clientY - rect.top) / rect.height - 0.5;
+
+        credential.style.setProperty(
+            "--ry",
+            `${Math.max(-10, Math.min(10, x * 20))}deg`
+        );
+
+        credential.style.setProperty(
+            "--rx",
+            `${Math.max(-10, Math.min(10, -y * 20))}deg`
+        );
+
+    });
+
+
+    /* RETORNAR À POSIÇÃO ORIGINAL */
+
+    credential.addEventListener("pointerleave", () => {
+
+        credential.style.setProperty("--rx", "0deg");
+        credential.style.setProperty("--ry", "0deg");
+
+    });
+
+})();
+
+
