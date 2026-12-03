@@ -3722,3 +3722,31 @@ body {
     }
 
 }
+
+/* Fundo contínuo em telas maiores */
+
+@media (min-width: 1601px) {
+
+    .section.about,
+    .section.audience,
+    .section.contents,
+    .section.contact {
+        box-shadow: 0 0 0 100vmax var(--paper);
+        clip-path: inset(0 -100vmax);
+    }
+
+}
+
+/*   RESPONSIVIDADE — TELAS 4K */
+
+@media (min-width: 2800px) {
+
+    .hero {
+        max-width: 75%;
+    }
+
+    .section {
+        max-width: 75%;
+    }
+
+}
