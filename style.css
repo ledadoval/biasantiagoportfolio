@@ -343,11 +343,6 @@ h1 span {
     font-weight: 700
 }
 
-
-/* =====================================
-   ABOUT — INTERACTIVE TAGS
-===================================== */
-
 .tags {
     display: flex;
     flex-wrap: wrap;
@@ -502,10 +497,6 @@ h1 span {
     letter-spacing: 0;
 }
 
-/* =====================================
-   CONTATO — MINIMALISTA
-===================================== */
-
 .contact {
     background: var(--paper);
     color: var(--ink);
@@ -636,11 +627,6 @@ h1 span {
     }
 
 }
-
-
-/* =====================================
-   FOOTER — MINIMALIST
-===================================== */
 
 .footer {
     display: flex;
@@ -818,10 +804,6 @@ h1 span {
     }
 }
 
-/* =================================
-   LET'S TALK - BOTÕES DE CONTATO
-================================= */
-
 .contact-btn {
 
     min-width: 20px;
@@ -853,10 +835,6 @@ h1 span {
     }
 
 }
-
-/* =================================
-   INFINITE RACING MARQUEE
-================================= */
 
 .race-track {
     display: flex;
@@ -898,11 +876,6 @@ h1 span {
         animation: none;
     }
 }
-
-
-/* =====================================
-   EVENTOS COBERTOS
-===================================== */
 
 .events {
     background: var(--ink);
@@ -1111,11 +1084,6 @@ h1 span {
 
 }
 
-
-/* =====================================
-   PARCERIAS
-===================================== */
-
 .collabs-unified {
     background: var(--ink);
     color: var(--paper);
@@ -1293,11 +1261,6 @@ h1 span {
 
 }
 
-
-/* =====================================
-   FLOATING WHATSAPP
-===================================== */
-
 .whatsapp-float {
     position: fixed;
     bottom: 30px;
@@ -1408,10 +1371,6 @@ h1 span {
 
 }
 
-/* =====================================
-   BEYOND THE TRACK - INTERESTS
-===================================== */
-
 .sports-interests {
     margin-top: 30px;
 }
@@ -1478,11 +1437,6 @@ h1 span {
     }
 
 }
-
-
-/* =====================================
-   TYPOGRAPHY — LUXURY EDITORIAL
-===================================== */
 
 /* LOGOTIPO */
 
@@ -1634,12 +1588,6 @@ body {
     }
 
 }
-
-
-/* =====================================
-   ALL ACCESS PASS
-   BEYOND THE GRID
-===================================== */
 
 .pass-stage {
     position: relative;
@@ -1911,11 +1859,6 @@ body {
 
 }
 
-
-/* =====================================
-   NAVIGATION — QUIET LUXURY
-===================================== */
-
 .header {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
@@ -2058,11 +2001,6 @@ body {
     }
 
 }
-
-
-/* =====================================
-   ALCANCE E AUDIÊNCIA
-===================================== */
 
 .audience {
     background: var(--paper);
@@ -2309,11 +2247,6 @@ body {
     }
 
 }
-
-
-/* =====================================
-   CONTEÚDOS EM DESTAQUE
-===================================== */
 
 .contents {
     background: var(--paper);
@@ -2637,11 +2570,6 @@ body {
 
 }
 
-
-/* =====================================
-   PARCERIAS — BOTÕES DE CONTATO
-===================================== */
-
 .contact-links {
     display: flex;
     justify-content: center;
@@ -2729,11 +2657,6 @@ body {
     }
 
 }
-
-
-/* =====================================
-   HERO — AJUSTE FINAL
-===================================== */
 
 .hero {
     grid-template-columns: 1.1fr 0.9fr;
@@ -2856,11 +2779,6 @@ body {
 
 }
 
-
-/* =====================================
-   IDIOMAS — MINIMALISTA
-===================================== */
-
 .languages {
     margin-top: 22px;
     padding-top: 18px;
@@ -2892,9 +2810,7 @@ body {
 }
 
 
-/* =====================================
-   BEYOND THE GRID — CREDENCIAL 2026
-===================================== */
+/* BEYOND THE GRID — CREDENCIAL 2026 */
 
 .bia-pass-stage {
     --pass-width: 285px;
@@ -2924,9 +2840,7 @@ body {
 }
 
 
-/* =====================================
-   CORDÃO E CLIPE
-===================================== */
+/* CORDÃO E CLIPE */
 
 .bia-pass-cord {
     position: relative;
@@ -2982,9 +2896,7 @@ body {
 }
 
 
-/* =====================================
-   ESTRUTURA E INTERAÇÃO 3D
-===================================== */
+/* ESTRUTURA E INTERAÇÃO 3D */
 
 .bia-pass-tilt {
     width: var(--pass-width);
@@ -3059,11 +2971,6 @@ body {
 .bia-pass-tilt.is-flipped .bia-pass-front {
     pointer-events: none;
 }
-
-
-/* =====================================
-   FRENTE — MEDIA PASS
-===================================== */
 
 .bia-pass-front {
     display: flex;
@@ -3210,11 +3117,6 @@ body {
     text-align: right;
 }
 
-
-/* =====================================
-   VERSO — IDENTIFICAÇÃO PROFISSIONAL
-===================================== */
-
 .bia-pass-back {
     display: flex;
     flex-direction: column;
@@ -3252,11 +3154,6 @@ body {
 
     color: var(--rose);
 }
-
-
-/* =====================================
-   FOTO E IDENTIFICAÇÃO
-===================================== */
 
 .bia-pass-profile {
     display: flex;
@@ -3308,11 +3205,6 @@ body {
     color: var(--rose);
 }
 
-
-/* =====================================
-   EVENTOS COBERTOS
-===================================== */
-
 .bia-pass-events {
     margin-top: 3px;
     padding-top: 12px;
@@ -3342,11 +3234,6 @@ body {
 
     color: var(--paper);
 }
-
-
-/* =====================================
-   BOTÕES DE CONTATO
-===================================== */
 
 .bia-pass-socials {
     display: flex;
@@ -3406,10 +3293,6 @@ body {
 }
 
 
-/* =====================================
-   BOTÃO PARA VIRAR A CREDENCIAL
-===================================== */
-
 .bia-pass-toggle {
     margin-top: 25px;
     padding: 9px 20px;
@@ -3438,10 +3321,6 @@ body {
 }
 
 
-/* =====================================
-   RESPONSIVIDADE — TABLET
-===================================== */
-
 @media (max-width: 900px) {
 
     .bia-pass-stage {
@@ -3458,11 +3337,6 @@ body {
     }
 
 }
-
-
-/* =====================================
-   RESPONSIVIDADE — MOBILE
-===================================== */
 
 @media (max-width: 620px) {
 
@@ -3531,11 +3405,6 @@ body {
 
 }
 
-
-/* =====================================
-   ACESSIBILIDADE
-===================================== */
-
 @media (prefers-reduced-motion: reduce) {
 
     .bia-pass-cord {
@@ -3550,10 +3419,6 @@ body {
     }
 
 }
-
-/* =====================================
-   CREDENCIAL — VERSO COMPACTO
-===================================== */
 
 .bia-pass-back {
     gap: 8px;
@@ -3645,10 +3510,6 @@ body {
     }
 
 }
-
-/* =====================================
-   HERO — COMPOSIÇÃO HARMÔNICA
-===================================== */
 
 .hero {
     display: grid;
@@ -3808,6 +3669,56 @@ body {
 
     .hero .button {
         margin-top: 22px;
+    }
+
+}
+
+.hero .bia-pass-toggle {
+    display: none !important;
+}
+
+@media (max-width: 620px) {
+
+    .hero .hero-copy .eyebrow,
+    .hero .hero-copy .hero-description {
+        display: none;
+    }
+
+    .hero .hero-copy {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        width: 100%;
+        max-width: 100%;
+        padding: 25px 0 35px;
+        margin: 0 auto;
+
+        text-align: center;
+    }
+
+    .hero .hero-copy h1 {
+        margin: 0;
+        font-size: clamp(32px, 9.5vw, 45px);
+        line-height: 1.05;
+        text-align: center;
+    }
+
+    .hero .hero-copy .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin: 25px auto 0;
+        pointer-events: auto;
+    }
+
+}
+
+@media (max-width: 620px) {
+
+    .hero .bia-pass-face {
+        box-shadow: inset 0 0 0 1px #FFFFFF15;
     }
 
 }
